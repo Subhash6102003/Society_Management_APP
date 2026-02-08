@@ -1,0 +1,44 @@
+package com.societyapp.features.payment.domain.usecase;
+
+import com.societyapp.features.payment.domain.repository.PaymentRepository;
+import dagger.internal.DaggerGenerated;
+import dagger.internal.Factory;
+import dagger.internal.QualifierMetadata;
+import dagger.internal.ScopeMetadata;
+import javax.annotation.processing.Generated;
+import javax.inject.Provider;
+
+@ScopeMetadata
+@QualifierMetadata
+@DaggerGenerated
+@Generated(
+    value = "dagger.internal.codegen.ComponentProcessor",
+    comments = "https://dagger.dev"
+)
+@SuppressWarnings({
+    "unchecked",
+    "rawtypes",
+    "KotlinInternal",
+    "KotlinInternalInJava"
+})
+public final class AddMeterReadingUseCase_Factory implements Factory<AddMeterReadingUseCase> {
+  private final Provider<PaymentRepository> paymentRepositoryProvider;
+
+  public AddMeterReadingUseCase_Factory(Provider<PaymentRepository> paymentRepositoryProvider) {
+    this.paymentRepositoryProvider = paymentRepositoryProvider;
+  }
+
+  @Override
+  public AddMeterReadingUseCase get() {
+    return newInstance(paymentRepositoryProvider.get());
+  }
+
+  public static AddMeterReadingUseCase_Factory create(
+      Provider<PaymentRepository> paymentRepositoryProvider) {
+    return new AddMeterReadingUseCase_Factory(paymentRepositoryProvider);
+  }
+
+  public static AddMeterReadingUseCase newInstance(PaymentRepository paymentRepository) {
+    return new AddMeterReadingUseCase(paymentRepository);
+  }
+}

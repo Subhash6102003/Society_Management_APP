@@ -1,0 +1,79 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Default deny all
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+    
+    // User profile pictures
+    match /users/{userId}/profile.{extension=**} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && 
+        request.auth.uid == userId &&
+        request.resource.size < 5 * 1024 * 1024 && // 5MB limit
+        request.resource.contentType.matches('image/.*');
+    }
+    
+    // Visitor photos - Guards and Admins can upload, all authenticated can read
+    match /visitors/{visitId}/photo.{extension=**} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && 
+        getUserRole(request.auth.uid) in ['guard', 'admin'] &&
+        request.resource.size < 10 * 1024 * 1024 && // 10MB limit
+        request.resource.contentType.matches('image/.*');
+    }
+    
+    // Worker photos - Only Admins can upload, all authenticated can read  
+    match /workers/{workerId}/photo.{extension=**} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && 
+        getUserRole(request.auth.uid) == 'admin' &&
+        request.resource.size < 5 * 1024 * 1024 && // 5MB limit
+        request.resource.contentType.matches('image/.*');
+    }
+    
+    // Service request attachments - Users can upload for their requests
+    match /service_requests/{requestId}/{filename=**} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && 
+        (isOwnerOfServiceRequest(requestId, request.auth.uid) || 
+         getUserRole(request.auth.uid) == 'admin') &&
+        request.resource.size < 10 * 1024 * 1024; // 10MB limit
+    }
+    
+    // Announcement attachments - Only Admins can upload, all can read
+    match /announcements/{announcementId}/{filename=**} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && 
+        getUserRole(request.auth.uid) == 'admin' &&
+        request.resource.size < 20 * 1024 * 1024; // 20MB limit
+    }
+    
+    // Society documents - Only Admins can manage
+    match /society/{societyId}/documents/{filename=**} {
+      allow read: if request.auth != null && 
+        isInSameSociety(request.auth.uid, societyId);
+      allow write: if request.auth != null && 
+        getUserRole(request.auth.uid) == 'admin' &&
+        isInSameSociety(request.auth.uid, societyId);
+    }
+    
+    // Helper functions
+    function getUserRole(userId) {
+      return firestore.get(/databases/(default)/documents/users/$(userId)).data.role;
+    }
+    
+    function isInSameSociety(userId, societyId) {
+      let user = firestore.get(/databases/(default)/documents/users/$(userId));
+      return user.data.societyId == societyId;
+    }
+    
+    function isOwnerOfServiceRequest(requestId, userId) {
+      let request = firestore.get(/databases/(default)/documents/service_requests/$(requestId));
+      return request.data.userId == userId;
+    }
+  }
+}

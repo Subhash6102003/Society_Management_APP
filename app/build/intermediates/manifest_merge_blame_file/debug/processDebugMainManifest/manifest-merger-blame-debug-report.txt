@@ -1,0 +1,794 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.societyapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Camera Permissions -->
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->E:\society management app\app\src\main\AndroidManifest.xml:6:5-65
+12-->E:\society management app\app\src\main\AndroidManifest.xml:6:22-62
+13
+14    <uses-feature android:name="android.hardware.camera.any" />
+14-->E:\society management app\app\src\main\AndroidManifest.xml:7:5-64
+14-->E:\society management app\app\src\main\AndroidManifest.xml:7:19-61
+15
+16    <!-- Internet & Network -->
+17    <uses-permission android:name="android.permission.INTERNET" />
+17-->E:\society management app\app\src\main\AndroidManifest.xml:10:5-67
+17-->E:\society management app\app\src\main\AndroidManifest.xml:10:22-64
+18    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+18-->E:\society management app\app\src\main\AndroidManifest.xml:11:5-79
+18-->E:\society management app\app\src\main\AndroidManifest.xml:11:22-76
+19
+20    <!-- Storage -->
+21    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+21-->E:\society management app\app\src\main\AndroidManifest.xml:14:5-80
+21-->E:\society management app\app\src\main\AndroidManifest.xml:14:22-77
+22    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+22-->E:\society management app\app\src\main\AndroidManifest.xml:15:5-81
+22-->E:\society management app\app\src\main\AndroidManifest.xml:15:22-78
+23
+24    <!-- Phone & Notifications -->
+25    <uses-permission android:name="android.permission.CALL_PHONE" />
+25-->E:\society management app\app\src\main\AndroidManifest.xml:18:5-69
+25-->E:\society management app\app\src\main\AndroidManifest.xml:18:22-66
+26    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+26-->E:\society management app\app\src\main\AndroidManifest.xml:19:5-81
+26-->E:\society management app\app\src\main\AndroidManifest.xml:19:22-78
+27    <uses-permission android:name="android.permission.WAKE_LOCK" />
+27-->E:\society management app\app\src\main\AndroidManifest.xml:20:5-68
+27-->E:\society management app\app\src\main\AndroidManifest.xml:20:22-65
+28
+29    <!-- Firebase Messaging -->
+30    <uses-permission android:name="android.permission.VIBRATE" />
+30-->E:\society management app\app\src\main\AndroidManifest.xml:23:5-66
+30-->E:\society management app\app\src\main\AndroidManifest.xml:23:22-63
+31
+32    <!-- Location (for emergency features) -->
+33    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+33-->E:\society management app\app\src\main\AndroidManifest.xml:26:5-79
+33-->E:\society management app\app\src\main\AndroidManifest.xml:26:22-76
+34    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+34-->E:\society management app\app\src\main\AndroidManifest.xml:27:5-81
+34-->E:\society management app\app\src\main\AndroidManifest.xml:27:22-78
+35
+36    <queries>
+36-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:10:5-39:15
+37        <intent>
+37-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:11:9-17:18
+38            <action android:name="android.intent.action.VIEW" />
+38-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:12:13-65
+38-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:12:21-62
+39
+40            <data
+40-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:14:13-16:38
+41                android:mimeType="*/*"
+41-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:15:17-39
+42                android:scheme="*" />
+42-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:16:17-35
+43        </intent>
+44        <intent>
+44-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:18:9-27:18
+45            <action android:name="android.intent.action.VIEW" />
+45-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:12:13-65
+45-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:12:21-62
+46
+47            <category android:name="android.intent.category.BROWSABLE" />
+47-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:21:13-74
+47-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:21:23-71
+48
+49            <data
+49-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:14:13-16:38
+50                android:host="pay"
+51                android:mimeType="*/*"
+51-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:15:17-39
+52                android:scheme="upi" />
+52-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:16:17-35
+53        </intent>
+54        <intent>
+54-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:28:9-30:18
+55            <action android:name="android.intent.action.MAIN" />
+55-->E:\society management app\app\src\main\AndroidManifest.xml:45:17-69
+55-->E:\society management app\app\src\main\AndroidManifest.xml:45:25-66
+56        </intent>
+57        <intent>
+57-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:31:9-35:18
+58            <action android:name="android.intent.action.SEND" />
+58-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:32:13-65
+58-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:32:21-62
+59
+60            <data android:mimeType="*/*" />
+60-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:14:13-16:38
+60-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:15:17-39
+61        </intent>
+62        <intent>
+62-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:36:9-38:18
+63            <action android:name="rzp.device_token.share" />
+63-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:37:13-61
+63-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:37:21-58
+64        </intent>
+65    </queries>
+66
+67    <uses-feature
+67-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ff250bac24a9989fbd9c42ba22da9ce3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:26:5-28:35
+68        android:glEsVersion="0x00020000"
+68-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ff250bac24a9989fbd9c42ba22da9ce3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:27:9-41
+69        android:required="true" />
+69-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ff250bac24a9989fbd9c42ba22da9ce3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:28:9-32
+70
+71    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+71-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:23:5-77
+71-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:23:22-74
+72    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+72-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:26:5-82
+72-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:26:22-79
+73    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+73-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:25:5-79
+73-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:25:22-76
+74    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+74-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:26:5-88
+74-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:26:22-85
+75    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+75-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:27:5-82
+75-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:27:22-79
+76    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+76-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:26:5-110
+76-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:26:22-107
+77    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+77-->[com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\b0260b2e146a425e3a21348e661c9f25\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:9:5-98
+77-->[com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\b0260b2e146a425e3a21348e661c9f25\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:9:22-95
+78
+79    <permission
+79-->[androidx.core:core:1.13.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\70b97f80759c86ec7d192b900bf5baa6\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+80        android:name="com.societyapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+80-->[androidx.core:core:1.13.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\70b97f80759c86ec7d192b900bf5baa6\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+81        android:protectionLevel="signature" />
+81-->[androidx.core:core:1.13.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\70b97f80759c86ec7d192b900bf5baa6\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+82
+83    <uses-permission android:name="com.societyapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+83-->[androidx.core:core:1.13.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\70b97f80759c86ec7d192b900bf5baa6\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+83-->[androidx.core:core:1.13.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\70b97f80759c86ec7d192b900bf5baa6\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+84
+85    <application
+85-->E:\society management app\app\src\main\AndroidManifest.xml:29:5-75:19
+86        android:name="com.societyapp.SocietyApplication"
+86-->E:\society management app\app\src\main\AndroidManifest.xml:30:9-43
+87        android:allowBackup="true"
+87-->E:\society management app\app\src\main\AndroidManifest.xml:31:9-35
+88        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+88-->[androidx.core:core:1.13.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\70b97f80759c86ec7d192b900bf5baa6\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+89        android:dataExtractionRules="@xml/data_extraction_rules"
+89-->E:\society management app\app\src\main\AndroidManifest.xml:32:9-65
+90        android:debuggable="true"
+91        android:extractNativeLibs="false"
+92        android:fullBackupContent="@xml/backup_rules"
+92-->E:\society management app\app\src\main\AndroidManifest.xml:33:9-54
+93        android:icon="@mipmap/ic_launcher"
+93-->E:\society management app\app\src\main\AndroidManifest.xml:34:9-43
+94        android:label="@string/app_name"
+94-->E:\society management app\app\src\main\AndroidManifest.xml:35:9-41
+95        android:testOnly="true"
+96        android:theme="@style/Theme.SocietyApp" >
+96-->E:\society management app\app\src\main\AndroidManifest.xml:36:9-48
+97
+98        <!-- Main Activity -->
+99        <activity
+99-->E:\society management app\app\src\main\AndroidManifest.xml:40:9-48:20
+100            android:name="com.societyapp.presentation.MainActivity"
+100-->E:\society management app\app\src\main\AndroidManifest.xml:41:13-54
+101            android:exported="true"
+101-->E:\society management app\app\src\main\AndroidManifest.xml:42:13-36
+102            android:theme="@style/Theme.SocietyApp" >
+102-->E:\society management app\app\src\main\AndroidManifest.xml:43:13-52
+103            <intent-filter>
+103-->E:\society management app\app\src\main\AndroidManifest.xml:44:13-47:29
+104                <action android:name="android.intent.action.MAIN" />
+104-->E:\society management app\app\src\main\AndroidManifest.xml:45:17-69
+104-->E:\society management app\app\src\main\AndroidManifest.xml:45:25-66
+105
+106                <category android:name="android.intent.category.LAUNCHER" />
+106-->E:\society management app\app\src\main\AndroidManifest.xml:46:17-77
+106-->E:\society management app\app\src\main\AndroidManifest.xml:46:27-74
+107            </intent-filter>
+108        </activity>
+109
+110        <!-- Camera Activity -->
+111        <activity
+111-->E:\society management app\app\src\main\AndroidManifest.xml:51:9-54:52
+112            android:name="com.societyapp.features.visitor.presentation.CameraActivity"
+112-->E:\society management app\app\src\main\AndroidManifest.xml:52:13-73
+113            android:exported="false"
+113-->E:\society management app\app\src\main\AndroidManifest.xml:53:13-37
+114            android:screenOrientation="portrait" />
+114-->E:\society management app\app\src\main\AndroidManifest.xml:54:13-49
+115
+116        <!-- Firebase Messaging Service -->
+117        <service
+117-->E:\society management app\app\src\main\AndroidManifest.xml:57:9-63:19
+118            android:name="com.societyapp.utils.FirebaseMessagingService"
+118-->E:\society management app\app\src\main\AndroidManifest.xml:58:13-59
+119            android:exported="false" >
+119-->E:\society management app\app\src\main\AndroidManifest.xml:59:13-37
+120            <intent-filter>
+120-->E:\society management app\app\src\main\AndroidManifest.xml:60:13-62:29
+121                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+121-->E:\society management app\app\src\main\AndroidManifest.xml:61:17-78
+121-->E:\society management app\app\src\main\AndroidManifest.xml:61:25-75
+122            </intent-filter>
+123        </service>
+124
+125        <!-- File Provider for Camera -->
+126        <provider
+127            android:name="androidx.core.content.FileProvider"
+127-->E:\society management app\app\src\main\AndroidManifest.xml:67:13-62
+128            android:authorities="com.societyapp.provider"
+128-->E:\society management app\app\src\main\AndroidManifest.xml:68:13-60
+129            android:exported="false"
+129-->E:\society management app\app\src\main\AndroidManifest.xml:69:13-37
+130            android:grantUriPermissions="true" >
+130-->E:\society management app\app\src\main\AndroidManifest.xml:70:13-47
+131            <meta-data
+131-->E:\society management app\app\src\main\AndroidManifest.xml:71:13-73:58
+132                android:name="android.support.FILE_PROVIDER_PATHS"
+132-->E:\society management app\app\src\main\AndroidManifest.xml:72:17-67
+133                android:resource="@xml/provider_paths" />
+133-->E:\society management app\app\src\main\AndroidManifest.xml:73:17-55
+134        </provider>
+135
+136        <activity
+136-->[androidx.compose.ui:ui-tooling-android:1.7.4] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\bc972aa91c0052ab875722404078b52c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:23:9-25:39
+137            android:name="androidx.compose.ui.tooling.PreviewActivity"
+137-->[androidx.compose.ui:ui-tooling-android:1.7.4] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\bc972aa91c0052ab875722404078b52c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:24:13-71
+138            android:exported="true" />
+138-->[androidx.compose.ui:ui-tooling-android:1.7.4] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\bc972aa91c0052ab875722404078b52c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:25:13-36
+139        <activity
+139-->[androidx.compose.ui:ui-test-manifest:1.7.4] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\53aec6dec074b81bae2798cbdfef352d\transformed\jetified-ui-test-manifest-1.7.4\AndroidManifest.xml:23:9-25:39
+140            android:name="androidx.activity.ComponentActivity"
+140-->[androidx.compose.ui:ui-test-manifest:1.7.4] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\53aec6dec074b81bae2798cbdfef352d\transformed\jetified-ui-test-manifest-1.7.4\AndroidManifest.xml:24:13-63
+141            android:exported="true" />
+141-->[androidx.compose.ui:ui-test-manifest:1.7.4] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\53aec6dec074b81bae2798cbdfef352d\transformed\jetified-ui-test-manifest-1.7.4\AndroidManifest.xml:25:13-36
+142
+143        <service
+143-->[androidx.camera:camera-camera2:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\4bd7a4a531ff34a86c825b5d8310af01\transformed\jetified-camera-camera2-1.3.1\AndroidManifest.xml:24:9-33:19
+144            android:name="androidx.camera.core.impl.MetadataHolderService"
+144-->[androidx.camera:camera-camera2:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\4bd7a4a531ff34a86c825b5d8310af01\transformed\jetified-camera-camera2-1.3.1\AndroidManifest.xml:25:13-75
+145            android:enabled="false"
+145-->[androidx.camera:camera-camera2:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\4bd7a4a531ff34a86c825b5d8310af01\transformed\jetified-camera-camera2-1.3.1\AndroidManifest.xml:26:13-36
+146            android:exported="false" >
+146-->[androidx.camera:camera-camera2:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\4bd7a4a531ff34a86c825b5d8310af01\transformed\jetified-camera-camera2-1.3.1\AndroidManifest.xml:27:13-37
+147            <meta-data
+147-->[androidx.camera:camera-camera2:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\4bd7a4a531ff34a86c825b5d8310af01\transformed\jetified-camera-camera2-1.3.1\AndroidManifest.xml:30:13-32:89
+148                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+148-->[androidx.camera:camera-camera2:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\4bd7a4a531ff34a86c825b5d8310af01\transformed\jetified-camera-camera2-1.3.1\AndroidManifest.xml:31:17-103
+149                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+149-->[androidx.camera:camera-camera2:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\4bd7a4a531ff34a86c825b5d8310af01\transformed\jetified-camera-camera2-1.3.1\AndroidManifest.xml:32:17-86
+150        </service>
+151
+152        <receiver
+152-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:42:9-49:20
+153            android:name="com.razorpay.RzpTokenReceiver"
+153-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:43:13-57
+154            android:exported="true" >
+154-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:44:13-36
+155            <intent-filter>
+155-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:46:13-48:29
+156                <action android:name="rzp.device_token.share" />
+156-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:37:13-61
+156-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:37:21-58
+157            </intent-filter>
+158        </receiver>
+159
+160        <activity
+160-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:51:9-59:20
+161            android:name="com.razorpay.CheckoutActivity"
+161-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:52:13-57
+162            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+162-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:53:13-83
+163            android:exported="false"
+163-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:54:13-37
+164            android:theme="@style/CheckoutTheme" >
+164-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:55:13-49
+165            <intent-filter>
+165-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:56:13-58:29
+166                <action android:name="android.intent.action.MAIN" />
+166-->E:\society management app\app\src\main\AndroidManifest.xml:45:17-69
+166-->E:\society management app\app\src\main\AndroidManifest.xml:45:25-66
+167            </intent-filter>
+168        </activity>
+169
+170        <meta-data
+170-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:61:9-63:58
+171            android:name="com.razorpay.plugin.googlepay_all"
+171-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:62:13-61
+172            android:value="com.razorpay.RzpGpayMerged" />
+172-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:63:13-55
+173
+174        <activity
+174-->[com.google.android.gms:play-services-auth:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\121a6c0b1474ed835a492f7c991fc952\transformed\jetified-play-services-auth-17.0.0\AndroidManifest.xml:23:9-27:75
+175            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+175-->[com.google.android.gms:play-services-auth:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\121a6c0b1474ed835a492f7c991fc952\transformed\jetified-play-services-auth-17.0.0\AndroidManifest.xml:24:13-93
+176            android:excludeFromRecents="true"
+176-->[com.google.android.gms:play-services-auth:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\121a6c0b1474ed835a492f7c991fc952\transformed\jetified-play-services-auth-17.0.0\AndroidManifest.xml:25:13-46
+177            android:exported="false"
+177-->[com.google.android.gms:play-services-auth:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\121a6c0b1474ed835a492f7c991fc952\transformed\jetified-play-services-auth-17.0.0\AndroidManifest.xml:26:13-37
+178            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+178-->[com.google.android.gms:play-services-auth:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\121a6c0b1474ed835a492f7c991fc952\transformed\jetified-play-services-auth-17.0.0\AndroidManifest.xml:27:13-72
+179        <!--
+180            Service handling Google Sign-In user revocation. For apps that do not integrate with
+181            Google Sign-In, this service will never be started.
+182        -->
+183        <service
+183-->[com.google.android.gms:play-services-auth:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\121a6c0b1474ed835a492f7c991fc952\transformed\jetified-play-services-auth-17.0.0\AndroidManifest.xml:33:9-36:110
+184            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+184-->[com.google.android.gms:play-services-auth:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\121a6c0b1474ed835a492f7c991fc952\transformed\jetified-play-services-auth-17.0.0\AndroidManifest.xml:34:13-89
+185            android:exported="true"
+185-->[com.google.android.gms:play-services-auth:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\121a6c0b1474ed835a492f7c991fc952\transformed\jetified-play-services-auth-17.0.0\AndroidManifest.xml:35:13-36
+186            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" />
+186-->[com.google.android.gms:play-services-auth:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\121a6c0b1474ed835a492f7c991fc952\transformed\jetified-play-services-auth-17.0.0\AndroidManifest.xml:36:13-107
+187        <service
+187-->[com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\5811c5bf32e614b1d313c2b1e60070d9\transformed\jetified-firebase-auth-ktx-22.3.1\AndroidManifest.xml:8:9-14:19
+188            android:name="com.google.firebase.components.ComponentDiscoveryService"
+188-->[com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\5811c5bf32e614b1d313c2b1e60070d9\transformed\jetified-firebase-auth-ktx-22.3.1\AndroidManifest.xml:9:13-84
+189            android:directBootAware="true"
+189-->[com.google.firebase:firebase-common:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2add159f7ef779c7d45390122c652485\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:32:13-43
+190            android:exported="false" >
+190-->[com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\5811c5bf32e614b1d313c2b1e60070d9\transformed\jetified-firebase-auth-ktx-22.3.1\AndroidManifest.xml:10:13-37
+191            <meta-data
+191-->[com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\5811c5bf32e614b1d313c2b1e60070d9\transformed\jetified-firebase-auth-ktx-22.3.1\AndroidManifest.xml:11:13-13:85
+192                android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar"
+192-->[com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\5811c5bf32e614b1d313c2b1e60070d9\transformed\jetified-firebase-auth-ktx-22.3.1\AndroidManifest.xml:12:17-119
+193                android:value="com.google.firebase.components.ComponentRegistrar" />
+193-->[com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\5811c5bf32e614b1d313c2b1e60070d9\transformed\jetified-firebase-auth-ktx-22.3.1\AndroidManifest.xml:13:17-82
+194            <meta-data
+194-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:69:13-71:85
+195                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+195-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:70:17-109
+196                android:value="com.google.firebase.components.ComponentRegistrar" />
+196-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:71:17-82
+197            <meta-data
+197-->[com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\a9a1acddd896706508f3036bf0354b5c\transformed\jetified-firebase-storage-ktx-20.3.0\AndroidManifest.xml:12:13-14:85
+198                android:name="com.google.firebase.components:com.google.firebase.storage.ktx.FirebaseStorageLegacyRegistrar"
+198-->[com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\a9a1acddd896706508f3036bf0354b5c\transformed\jetified-firebase-storage-ktx-20.3.0\AndroidManifest.xml:13:17-125
+199                android:value="com.google.firebase.components.ComponentRegistrar" />
+199-->[com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\a9a1acddd896706508f3036bf0354b5c\transformed\jetified-firebase-storage-ktx-20.3.0\AndroidManifest.xml:14:17-82
+200            <meta-data
+200-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\943914877ecb8744ddd52666db0bed8b\transformed\jetified-firebase-storage-20.3.0\AndroidManifest.xml:30:13-32:85
+201                android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar"
+201-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\943914877ecb8744ddd52666db0bed8b\transformed\jetified-firebase-storage-20.3.0\AndroidManifest.xml:31:17-118
+202                android:value="com.google.firebase.components.ComponentRegistrar" />
+202-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\943914877ecb8744ddd52666db0bed8b\transformed\jetified-firebase-storage-20.3.0\AndroidManifest.xml:32:17-82
+203            <meta-data
+203-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\943914877ecb8744ddd52666db0bed8b\transformed\jetified-firebase-storage-20.3.0\AndroidManifest.xml:33:13-35:85
+204                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+204-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\943914877ecb8744ddd52666db0bed8b\transformed\jetified-firebase-storage-20.3.0\AndroidManifest.xml:34:17-107
+205                android:value="com.google.firebase.components.ComponentRegistrar" />
+205-->[com.google.firebase:firebase-storage:20.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\943914877ecb8744ddd52666db0bed8b\transformed\jetified-firebase-storage-20.3.0\AndroidManifest.xml:35:17-82
+206            <meta-data
+206-->[com.google.firebase:firebase-firestore-ktx:24.10.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\cdbfd8e43096cc4c8ef93e13b75a8edb\transformed\jetified-firebase-firestore-ktx-24.10.2\AndroidManifest.xml:12:13-14:85
+207                android:name="com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar"
+207-->[com.google.firebase:firebase-firestore-ktx:24.10.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\cdbfd8e43096cc4c8ef93e13b75a8edb\transformed\jetified-firebase-firestore-ktx-24.10.2\AndroidManifest.xml:13:17-129
+208                android:value="com.google.firebase.components.ComponentRegistrar" />
+208-->[com.google.firebase:firebase-firestore-ktx:24.10.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\cdbfd8e43096cc4c8ef93e13b75a8edb\transformed\jetified-firebase-firestore-ktx-24.10.2\AndroidManifest.xml:14:17-82
+209            <meta-data
+209-->[com.google.firebase:firebase-firestore:24.10.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\dc5db16828b277781f1c8f54638c55e9\transformed\jetified-firebase-firestore-24.10.2\AndroidManifest.xml:17:13-19:85
+210                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+210-->[com.google.firebase:firebase-firestore:24.10.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\dc5db16828b277781f1c8f54638c55e9\transformed\jetified-firebase-firestore-24.10.2\AndroidManifest.xml:18:17-122
+211                android:value="com.google.firebase.components.ComponentRegistrar" />
+211-->[com.google.firebase:firebase-firestore:24.10.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\dc5db16828b277781f1c8f54638c55e9\transformed\jetified-firebase-firestore-24.10.2\AndroidManifest.xml:19:17-82
+212            <meta-data
+212-->[com.google.firebase:firebase-firestore:24.10.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\dc5db16828b277781f1c8f54638c55e9\transformed\jetified-firebase-firestore-24.10.2\AndroidManifest.xml:20:13-22:85
+213                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+213-->[com.google.firebase:firebase-firestore:24.10.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\dc5db16828b277781f1c8f54638c55e9\transformed\jetified-firebase-firestore-24.10.2\AndroidManifest.xml:21:17-111
+214                android:value="com.google.firebase.components.ComponentRegistrar" />
+214-->[com.google.firebase:firebase-firestore:24.10.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\dc5db16828b277781f1c8f54638c55e9\transformed\jetified-firebase-firestore-24.10.2\AndroidManifest.xml:22:17-82
+215            <meta-data
+215-->[com.google.firebase:firebase-messaging-ktx:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ab1a20c81b54d12833da81673a3b797e\transformed\jetified-firebase-messaging-ktx-23.4.1\AndroidManifest.xml:26:13-28:85
+216                android:name="com.google.firebase.components:com.google.firebase.messaging.ktx.FirebaseMessagingLegacyRegistrar"
+216-->[com.google.firebase:firebase-messaging-ktx:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ab1a20c81b54d12833da81673a3b797e\transformed\jetified-firebase-messaging-ktx-23.4.1\AndroidManifest.xml:27:17-129
+217                android:value="com.google.firebase.components.ComponentRegistrar" />
+217-->[com.google.firebase:firebase-messaging-ktx:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ab1a20c81b54d12833da81673a3b797e\transformed\jetified-firebase-messaging-ktx-23.4.1\AndroidManifest.xml:28:17-82
+218            <meta-data
+218-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:57:13-59:85
+219                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+219-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:58:17-122
+220                android:value="com.google.firebase.components.ComponentRegistrar" />
+220-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:59:17-82
+221            <meta-data
+221-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:60:13-62:85
+222                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+222-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:61:17-119
+223                android:value="com.google.firebase.components.ComponentRegistrar" />
+223-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:62:17-82
+224            <meta-data
+224-->[com.google.firebase:firebase-appcheck:17.1.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ac30cb1f052d5a6e6eadbfd6abf02852\transformed\jetified-firebase-appcheck-17.1.2\AndroidManifest.xml:25:13-27:85
+225                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+225-->[com.google.firebase:firebase-appcheck:17.1.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ac30cb1f052d5a6e6eadbfd6abf02852\transformed\jetified-firebase-appcheck-17.1.2\AndroidManifest.xml:26:17-120
+226                android:value="com.google.firebase.components.ComponentRegistrar" />
+226-->[com.google.firebase:firebase-appcheck:17.1.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ac30cb1f052d5a6e6eadbfd6abf02852\transformed\jetified-firebase-appcheck-17.1.2\AndroidManifest.xml:27:17-82
+227            <meta-data
+227-->[com.google.firebase:firebase-appcheck:17.1.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ac30cb1f052d5a6e6eadbfd6abf02852\transformed\jetified-firebase-appcheck-17.1.2\AndroidManifest.xml:28:13-30:85
+228                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+228-->[com.google.firebase:firebase-appcheck:17.1.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ac30cb1f052d5a6e6eadbfd6abf02852\transformed\jetified-firebase-appcheck-17.1.2\AndroidManifest.xml:29:17-117
+229                android:value="com.google.firebase.components.ComponentRegistrar" />
+229-->[com.google.firebase:firebase-appcheck:17.1.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ac30cb1f052d5a6e6eadbfd6abf02852\transformed\jetified-firebase-appcheck-17.1.2\AndroidManifest.xml:30:17-82
+230            <meta-data
+230-->[com.google.firebase:firebase-analytics-ktx:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\8b4302b9e80d915c843cc800f30b8b48\transformed\jetified-firebase-analytics-ktx-21.5.1\AndroidManifest.xml:11:13-13:85
+231                android:name="com.google.firebase.components:com.google.firebase.analytics.ktx.FirebaseAnalyticsLegacyRegistrar"
+231-->[com.google.firebase:firebase-analytics-ktx:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\8b4302b9e80d915c843cc800f30b8b48\transformed\jetified-firebase-analytics-ktx-21.5.1\AndroidManifest.xml:12:17-129
+232                android:value="com.google.firebase.components.ComponentRegistrar" />
+232-->[com.google.firebase:firebase-analytics-ktx:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\8b4302b9e80d915c843cc800f30b8b48\transformed\jetified-firebase-analytics-ktx-21.5.1\AndroidManifest.xml:13:17-82
+233            <meta-data
+233-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:37:13-39:85
+234                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+234-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:38:17-139
+235                android:value="com.google.firebase.components.ComponentRegistrar" />
+235-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:39:17-82
+236            <meta-data
+236-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\50e8de5cb90fcddd2bcbb05239284027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:15:13-17:85
+237                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+237-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\50e8de5cb90fcddd2bcbb05239284027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:16:17-130
+238                android:value="com.google.firebase.components.ComponentRegistrar" />
+238-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\50e8de5cb90fcddd2bcbb05239284027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:17:17-82
+239            <meta-data
+239-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\50e8de5cb90fcddd2bcbb05239284027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:18:13-20:85
+240                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+240-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\50e8de5cb90fcddd2bcbb05239284027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:19:17-127
+241                android:value="com.google.firebase.components.ComponentRegistrar" />
+241-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\50e8de5cb90fcddd2bcbb05239284027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:20:17-82
+242            <meta-data
+242-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c0aa536bb8d5c96a07e2f3697868a4d8\transformed\jetified-firebase-common-ktx-20.4.2\AndroidManifest.xml:12:13-14:85
+243                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+243-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c0aa536bb8d5c96a07e2f3697868a4d8\transformed\jetified-firebase-common-ktx-20.4.2\AndroidManifest.xml:13:17-116
+244                android:value="com.google.firebase.components.ComponentRegistrar" />
+244-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c0aa536bb8d5c96a07e2f3697868a4d8\transformed\jetified-firebase-common-ktx-20.4.2\AndroidManifest.xml:14:17-82
+245            <meta-data
+245-->[com.google.firebase:firebase-common:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2add159f7ef779c7d45390122c652485\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:35:13-37:85
+246                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+246-->[com.google.firebase:firebase-common:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2add159f7ef779c7d45390122c652485\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:36:17-109
+247                android:value="com.google.firebase.components.ComponentRegistrar" />
+247-->[com.google.firebase:firebase-common:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2add159f7ef779c7d45390122c652485\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:37:17-82
+248            <meta-data
+248-->[com.google.firebase:firebase-datatransport:18.1.7] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ecd1fec21c92fd5c9aa13bc21b063731\transformed\jetified-firebase-datatransport-18.1.7\AndroidManifest.xml:27:13-29:85
+249                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+249-->[com.google.firebase:firebase-datatransport:18.1.7] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ecd1fec21c92fd5c9aa13bc21b063731\transformed\jetified-firebase-datatransport-18.1.7\AndroidManifest.xml:28:17-115
+250                android:value="com.google.firebase.components.ComponentRegistrar" />
+250-->[com.google.firebase:firebase-datatransport:18.1.7] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ecd1fec21c92fd5c9aa13bc21b063731\transformed\jetified-firebase-datatransport-18.1.7\AndroidManifest.xml:29:17-82
+251        </service>
+252
+253        <activity
+253-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:29:9-46:20
+254            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+254-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:30:13-80
+255            android:excludeFromRecents="true"
+255-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:31:13-46
+256            android:exported="true"
+256-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:32:13-36
+257            android:launchMode="singleTask"
+257-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:33:13-44
+258            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+258-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:34:13-72
+259            <intent-filter>
+259-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:35:13-45:29
+260                <action android:name="android.intent.action.VIEW" />
+260-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:12:13-65
+260-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:12:21-62
+261
+262                <category android:name="android.intent.category.DEFAULT" />
+262-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:38:17-76
+262-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:38:27-73
+263                <category android:name="android.intent.category.BROWSABLE" />
+263-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:21:13-74
+263-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:21:23-71
+264
+265                <data
+265-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:14:13-16:38
+266                    android:host="firebase.auth"
+267                    android:path="/"
+268                    android:scheme="genericidp" />
+268-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:16:17-35
+269            </intent-filter>
+270        </activity>
+271        <activity
+271-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:47:9-64:20
+272            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+272-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:48:13-79
+273            android:excludeFromRecents="true"
+273-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:49:13-46
+274            android:exported="true"
+274-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:50:13-36
+275            android:launchMode="singleTask"
+275-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:51:13-44
+276            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+276-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:52:13-72
+277            <intent-filter>
+277-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:53:13-63:29
+278                <action android:name="android.intent.action.VIEW" />
+278-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:12:13-65
+278-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:12:21-62
+279
+280                <category android:name="android.intent.category.DEFAULT" />
+280-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:38:17-76
+280-->[com.google.firebase:firebase-auth:22.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\eb15ffcf764b2d7768339bb671601594\transformed\jetified-firebase-auth-22.3.1\AndroidManifest.xml:38:27-73
+281                <category android:name="android.intent.category.BROWSABLE" />
+281-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:21:13-74
+281-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:21:23-71
+282
+283                <data
+283-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:14:13-16:38
+284                    android:host="firebase.auth"
+285                    android:path="/"
+286                    android:scheme="recaptcha" />
+286-->[com.razorpay:checkout:1.6.35] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\AndroidManifest.xml:16:17-35
+287            </intent-filter>
+288        </activity> <!-- Needs to be explicitly declared on P+ -->
+289        <uses-library
+289-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ff250bac24a9989fbd9c42ba22da9ce3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:33:9-35:40
+290            android:name="org.apache.http.legacy"
+290-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ff250bac24a9989fbd9c42ba22da9ce3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:34:13-50
+291            android:required="false" />
+291-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\ff250bac24a9989fbd9c42ba22da9ce3\transformed\jetified-play-services-maps-17.0.0\AndroidManifest.xml:35:13-37
+292
+293        <service
+293-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\bd914b2d90298bc4e8028bdb6cc31e4a\transformed\jetified-play-services-mlkit-barcode-scanning-18.3.0\AndroidManifest.xml:9:9-15:19
+294            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+294-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\bd914b2d90298bc4e8028bdb6cc31e4a\transformed\jetified-play-services-mlkit-barcode-scanning-18.3.0\AndroidManifest.xml:10:13-91
+295            android:directBootAware="true"
+295-->[com.google.mlkit:common:18.9.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c52e1006c3217efc69793d8bb7ed5e89\transformed\jetified-common-18.9.0\AndroidManifest.xml:17:13-43
+296            android:exported="false" >
+296-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\bd914b2d90298bc4e8028bdb6cc31e4a\transformed\jetified-play-services-mlkit-barcode-scanning-18.3.0\AndroidManifest.xml:11:13-37
+297            <meta-data
+297-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\bd914b2d90298bc4e8028bdb6cc31e4a\transformed\jetified-play-services-mlkit-barcode-scanning-18.3.0\AndroidManifest.xml:12:13-14:85
+298                android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+298-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\bd914b2d90298bc4e8028bdb6cc31e4a\transformed\jetified-play-services-mlkit-barcode-scanning-18.3.0\AndroidManifest.xml:13:17-120
+299                android:value="com.google.firebase.components.ComponentRegistrar" />
+299-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\bd914b2d90298bc4e8028bdb6cc31e4a\transformed\jetified-play-services-mlkit-barcode-scanning-18.3.0\AndroidManifest.xml:14:17-82
+300            <meta-data
+300-->[com.google.mlkit:vision-common:17.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\a7bb36a9d1f85b1b0225397d246d5958\transformed\jetified-vision-common-17.3.0\AndroidManifest.xml:12:13-14:85
+301                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+301-->[com.google.mlkit:vision-common:17.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\a7bb36a9d1f85b1b0225397d246d5958\transformed\jetified-vision-common-17.3.0\AndroidManifest.xml:13:17-124
+302                android:value="com.google.firebase.components.ComponentRegistrar" />
+302-->[com.google.mlkit:vision-common:17.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\a7bb36a9d1f85b1b0225397d246d5958\transformed\jetified-vision-common-17.3.0\AndroidManifest.xml:14:17-82
+303            <meta-data
+303-->[com.google.mlkit:common:18.9.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c52e1006c3217efc69793d8bb7ed5e89\transformed\jetified-common-18.9.0\AndroidManifest.xml:20:13-22:85
+304                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+304-->[com.google.mlkit:common:18.9.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c52e1006c3217efc69793d8bb7ed5e89\transformed\jetified-common-18.9.0\AndroidManifest.xml:21:17-120
+305                android:value="com.google.firebase.components.ComponentRegistrar" />
+305-->[com.google.mlkit:common:18.9.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c52e1006c3217efc69793d8bb7ed5e89\transformed\jetified-common-18.9.0\AndroidManifest.xml:22:17-82
+306        </service>
+307
+308        <provider
+308-->[com.google.mlkit:common:18.9.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c52e1006c3217efc69793d8bb7ed5e89\transformed\jetified-common-18.9.0\AndroidManifest.xml:9:9-13:38
+309            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+309-->[com.google.mlkit:common:18.9.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c52e1006c3217efc69793d8bb7ed5e89\transformed\jetified-common-18.9.0\AndroidManifest.xml:10:13-78
+310            android:authorities="com.societyapp.mlkitinitprovider"
+310-->[com.google.mlkit:common:18.9.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c52e1006c3217efc69793d8bb7ed5e89\transformed\jetified-common-18.9.0\AndroidManifest.xml:11:13-69
+311            android:exported="false"
+311-->[com.google.mlkit:common:18.9.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c52e1006c3217efc69793d8bb7ed5e89\transformed\jetified-common-18.9.0\AndroidManifest.xml:12:13-37
+312            android:initOrder="99" />
+312-->[com.google.mlkit:common:18.9.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\c52e1006c3217efc69793d8bb7ed5e89\transformed\jetified-common-18.9.0\AndroidManifest.xml:13:13-35
+313
+314        <receiver
+314-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:29:9-40:20
+315            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+315-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:30:13-78
+316            android:exported="true"
+316-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:31:13-36
+317            android:permission="com.google.android.c2dm.permission.SEND" >
+317-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:32:13-73
+318            <intent-filter>
+318-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:33:13-35:29
+319                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+319-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:34:17-81
+319-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:34:25-78
+320            </intent-filter>
+321
+322            <meta-data
+322-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:37:13-39:40
+323                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+323-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:38:17-92
+324                android:value="true" />
+324-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:39:17-37
+325        </receiver>
+326        <!--
+327             FirebaseMessagingService performs security checks at runtime,
+328             but set to not exported to explicitly avoid allowing another app to call it.
+329        -->
+330        <service
+330-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:46:9-53:19
+331            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+331-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:47:13-82
+332            android:directBootAware="true"
+332-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:48:13-43
+333            android:exported="false" >
+333-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:49:13-37
+334            <intent-filter android:priority="-500" >
+334-->E:\society management app\app\src\main\AndroidManifest.xml:60:13-62:29
+335                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+335-->E:\society management app\app\src\main\AndroidManifest.xml:61:17-78
+335-->E:\society management app\app\src\main\AndroidManifest.xml:61:25-75
+336            </intent-filter>
+337        </service>
+338
+339        <activity
+339-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\d38a2b8774fcacc509c177563e6a0e00\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+340            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+340-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\d38a2b8774fcacc509c177563e6a0e00\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+341            android:exported="false"
+341-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\d38a2b8774fcacc509c177563e6a0e00\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+342            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+342-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\d38a2b8774fcacc509c177563e6a0e00\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+343
+344        <property
+344-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:30:9-32:61
+345            android:name="android.adservices.AD_SERVICES_CONFIG"
+345-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:31:13-65
+346            android:resource="@xml/ga_ad_services_config" />
+346-->[com.google.android.gms:play-services-measurement-api:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\AndroidManifest.xml:32:13-58
+347
+348        <provider
+348-->[com.google.firebase:firebase-common:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2add159f7ef779c7d45390122c652485\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:23:9-28:39
+349            android:name="com.google.firebase.provider.FirebaseInitProvider"
+349-->[com.google.firebase:firebase-common:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2add159f7ef779c7d45390122c652485\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:24:13-77
+350            android:authorities="com.societyapp.firebaseinitprovider"
+350-->[com.google.firebase:firebase-common:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2add159f7ef779c7d45390122c652485\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:25:13-72
+351            android:directBootAware="true"
+351-->[com.google.firebase:firebase-common:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2add159f7ef779c7d45390122c652485\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:26:13-43
+352            android:exported="false"
+352-->[com.google.firebase:firebase-common:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2add159f7ef779c7d45390122c652485\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:27:13-37
+353            android:initOrder="100" />
+353-->[com.google.firebase:firebase-common:20.4.2] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2add159f7ef779c7d45390122c652485\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:28:13-36
+354
+355        <receiver
+355-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:29:9-33:20
+356            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+356-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:30:13-85
+357            android:enabled="true"
+357-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:31:13-35
+358            android:exported="false" >
+358-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:32:13-37
+359        </receiver>
+360
+361        <service
+361-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:35:9-38:40
+362            android:name="com.google.android.gms.measurement.AppMeasurementService"
+362-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:36:13-84
+363            android:enabled="true"
+363-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:37:13-35
+364            android:exported="false" />
+364-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:38:13-37
+365        <service
+365-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:39:9-43:72
+366            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+366-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:40:13-87
+367            android:enabled="true"
+367-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:41:13-35
+368            android:exported="false"
+368-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:42:13-37
+369            android:permission="android.permission.BIND_JOB_SERVICE" />
+369-->[com.google.android.gms:play-services-measurement:21.5.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\3d843668c4ba0733d810701bce56967e\transformed\jetified-play-services-measurement-21.5.1\AndroidManifest.xml:43:13-69
+370        <service
+370-->[androidx.room:room-runtime:2.6.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e88195c46fb53ea373e7bccfe87616cb\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+371            android:name="androidx.room.MultiInstanceInvalidationService"
+371-->[androidx.room:room-runtime:2.6.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e88195c46fb53ea373e7bccfe87616cb\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+372            android:directBootAware="true"
+372-->[androidx.room:room-runtime:2.6.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e88195c46fb53ea373e7bccfe87616cb\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+373            android:exported="false" />
+373-->[androidx.room:room-runtime:2.6.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e88195c46fb53ea373e7bccfe87616cb\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+374
+375        <provider
+375-->[androidx.emoji2:emoji2:1.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2c3f58dee3ef00a8f26c084beaf745fc\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+376            android:name="androidx.startup.InitializationProvider"
+376-->[androidx.emoji2:emoji2:1.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2c3f58dee3ef00a8f26c084beaf745fc\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+377            android:authorities="com.societyapp.androidx-startup"
+377-->[androidx.emoji2:emoji2:1.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2c3f58dee3ef00a8f26c084beaf745fc\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+378            android:exported="false" >
+378-->[androidx.emoji2:emoji2:1.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2c3f58dee3ef00a8f26c084beaf745fc\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+379            <meta-data
+379-->[androidx.emoji2:emoji2:1.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2c3f58dee3ef00a8f26c084beaf745fc\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+380                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+380-->[androidx.emoji2:emoji2:1.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2c3f58dee3ef00a8f26c084beaf745fc\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+381                android:value="androidx.startup" />
+381-->[androidx.emoji2:emoji2:1.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2c3f58dee3ef00a8f26c084beaf745fc\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+382            <meta-data
+382-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e0d33ced70d340ff592807a99d56d561\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:29:13-31:52
+383                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+383-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e0d33ced70d340ff592807a99d56d561\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:30:17-78
+384                android:value="androidx.startup" />
+384-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\e0d33ced70d340ff592807a99d56d561\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:31:17-49
+385            <meta-data
+385-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+386                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+386-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+387                android:value="androidx.startup" />
+387-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+388        </provider>
+389
+390        <uses-library
+390-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\df6ec32a79ee6e284290f67d2b582d2c\transformed\jetified-ads-adservices-1.0.0-beta05\AndroidManifest.xml:23:9-25:40
+391            android:name="android.ext.adservices"
+391-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\df6ec32a79ee6e284290f67d2b582d2c\transformed\jetified-ads-adservices-1.0.0-beta05\AndroidManifest.xml:24:13-50
+392            android:required="false" />
+392-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\df6ec32a79ee6e284290f67d2b582d2c\transformed\jetified-ads-adservices-1.0.0-beta05\AndroidManifest.xml:25:13-37
+393
+394        <meta-data
+394-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2dd11702fce16cb0e8e72ce836ef025f\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+395            android:name="com.google.android.gms.version"
+395-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2dd11702fce16cb0e8e72ce836ef025f\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+396            android:value="@integer/google_play_services_version" />
+396-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2dd11702fce16cb0e8e72ce836ef025f\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+397
+398        <receiver
+398-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+399            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+399-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+400            android:directBootAware="false"
+400-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+401            android:enabled="true"
+401-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+402            android:exported="true"
+402-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+403            android:permission="android.permission.DUMP" >
+403-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+404            <intent-filter>
+404-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+405                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+405-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+405-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+406            </intent-filter>
+407            <intent-filter>
+407-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+408                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+408-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+408-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+409            </intent-filter>
+410            <intent-filter>
+410-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+411                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+411-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+411-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+412            </intent-filter>
+413            <intent-filter>
+413-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+414                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+414-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+414-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+415            </intent-filter>
+416        </receiver>
+417
+418        <service
+418-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\8038e41a490904b54f91f7fa554fcdbb\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:28:9-34:19
+419            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+419-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\8038e41a490904b54f91f7fa554fcdbb\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:29:13-103
+420            android:exported="false" >
+420-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\8038e41a490904b54f91f7fa554fcdbb\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:30:13-37
+421            <meta-data
+421-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\8038e41a490904b54f91f7fa554fcdbb\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:31:13-33:39
+422                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+422-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\8038e41a490904b54f91f7fa554fcdbb\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:32:17-94
+423                android:value="cct" />
+423-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\8038e41a490904b54f91f7fa554fcdbb\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:33:17-36
+424        </service>
+425        <service
+425-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\79df9f92983e5f66877b99f623b287d0\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:26:9-30:19
+426            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+426-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\79df9f92983e5f66877b99f623b287d0\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:27:13-117
+427            android:exported="false"
+427-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\79df9f92983e5f66877b99f623b287d0\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:28:13-37
+428            android:permission="android.permission.BIND_JOB_SERVICE" >
+428-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\79df9f92983e5f66877b99f623b287d0\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:29:13-69
+429        </service>
+430
+431        <receiver
+431-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\79df9f92983e5f66877b99f623b287d0\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:32:9-34:40
+432            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+432-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\79df9f92983e5f66877b99f623b287d0\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:33:13-132
+433            android:exported="false" />
+433-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\subha\OneDrive\Desktop\unity\caches\8.11.1\transforms\79df9f92983e5f66877b99f623b287d0\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:34:13-37
+434    </application>
+435
+436</manifest>

@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.societyapp-mergeDebugResources-97:/layout/activity_splash.xml",
+        "source": "com.societyapp-main-100:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.societyapp-mergeDebugResources-97:/layout/activity_main.xml",
+        "source": "com.societyapp-main-100:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.societyapp-mergeDebugResources-97:/layout/activity_camera.xml",
+        "source": "com.societyapp-main-100:/layout/activity_camera.xml"
+    }
+]

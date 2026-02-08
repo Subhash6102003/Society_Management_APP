@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Backup Rules for Society Management App
+    Defines what data should be backed up by Android Auto Backup
+-->
+<full-backup-content>
+    <!-- Include shared preferences -->
+    <include domain="sharedpref" path="." />
+    
+    <!-- Include databases -->
+    <include domain="database" path="." />
+    
+    <!-- Exclude sensitive files -->
+    <exclude domain="sharedpref" path="user_session.xml" />
+    <exclude domain="database" path="temp" />
+    
+    <!-- Include app data but exclude cache -->
+    <include domain="file" path="." />
+    <exclude domain="file" path="cache/" />
+    
+</full-backup-content>

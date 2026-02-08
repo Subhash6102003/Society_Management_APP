@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.societyapp-mergeDebugResources-96:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "E:\\.gradle\\caches\\8.11.1\\transforms\\8b43e050c6d0cc870451c434fb426846\\transformed\\appcompat-1.6.1\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    }
+                }
+            ]
+        }
+    ]
+}

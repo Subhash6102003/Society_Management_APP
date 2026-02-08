@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.societyapp-main-100:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.societyapp-main-100:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/drawable_ic_payment.xml.flat",
+        "source": "com.societyapp-main-100:/drawable/ic_payment.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.societyapp-main-100:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/xml_file_provider_paths.xml.flat",
+        "source": "com.societyapp-main-100:/xml/file_provider_paths.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.societyapp-main-100:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.societyapp-main-100:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/layout_activity_main.xml.flat",
+        "source": "com.societyapp-main-100:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/xml_data_extraction_rules.xml.flat",
+        "source": "com.societyapp-main-100:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/drawable_ic_notification.xml.flat",
+        "source": "com.societyapp-main-100:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.societyapp-main-100:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.societyapp-main-100:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.societyapp-main-100:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.societyapp-main-100:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.societyapp-main-100:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/layout_activity_splash.xml.flat",
+        "source": "com.societyapp-main-100:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.societyapp-main-100:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.societyapp-main-100:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/drawable_ic_launcher.xml.flat",
+        "source": "com.societyapp-main-100:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.societyapp-main-100:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/layout_activity_camera.xml.flat",
+        "source": "com.societyapp-main-100:/layout/activity_camera.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/drawable_ic_check.xml.flat",
+        "source": "com.societyapp-main-100:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.societyapp-main-100:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/xml_provider_paths.xml.flat",
+        "source": "com.societyapp-main-100:/xml/provider_paths.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/xml_backup_rules.xml.flat",
+        "source": "com.societyapp-main-100:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.societyapp-debug-98:/drawable_ic_close.xml.flat",
+        "source": "com.societyapp-main-100:/drawable/ic_close.xml"
+    }
+]

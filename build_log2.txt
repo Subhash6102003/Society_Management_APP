@@ -1,0 +1,312 @@
+﻿Configuration on demand is an incubating feature.
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:processDebugGoogleServices UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE
+> Task :app:dataBindingTriggerDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:kspDebugKotlin
+
+> Task :app:compileDebugKotlin FAILED
+.\gradlew.bat : e: 
+file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/resident/presentation/ResidentDashboard.kt:184:45 
+Unresolved reference 'id'.
+At line:1 char:1
++ .\gradlew.bat :app:compileDebugKotlin --console=plain 2>&1 | Out-File ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (e: file:///E:/s...reference 'id'.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+e: 
+file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/resident/presentation/ResidentDashboard.kt:184:49 
+Unresolved reference 'onNavigateToPayments'.
+e: 
+file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/visitor/presentation/VisitorEntryScreen.kt:145:13 
+This material API is experimental and is likely to change or to be removed in the future.
+e: 
+file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/visitor/presentation/VisitorEntryScreen.kt:267:13 
+This material API is experimental and is likely to change or to be removed in the future.
+e: 
+file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/visitor/presentation/VisitorEntryScreen.kt:364:17 
+This material API is experimental and is likely to change or to be removed in the future.
+e: 
+file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/visitor/presentation/VisitorEntryScreen.kt:373:42 
+This material API is experimental and is likely to change or to be removed in the future.
+e: 
+file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/visitor/presentation/VisitorEntryScreen.kt:373:70 
+This material API is experimental and is likely to change or to be removed in the future.
+e: 
+file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/visitor/presentation/VisitorEntryScreen.kt:376:30 
+This material API is experimental and is likely to change or to be removed in the future.
+e: 
+file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/visitor/presentation/VisitorEntryScreen.kt:379:21 
+This material API is experimental and is likely to change or to be removed in the future.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/domain/entity/WorkerEntity.kt:170:24 
+Unresolved reference 'PaymentStatus'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/domain/entity/WorkerEntity.kt:170:40 
+Unresolved reference 'PaymentStatus'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:9:52 
+Unresolved reference 'dashboard'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:10:52 
+Unresolved reference 'dashboard'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:11:52 
+Unresolved reference 'task'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:12:52 
+Unresolved reference 'profile'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:13:52 
+Unresolved reference 'earnings'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:14:52 
+Unresolved reference 'schedule'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:46:28 
+Unresolved reference 'WorkerViewModel'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:46:46 
+Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:48:17 No 
+parameter with name 'viewModel' found.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:49:17 No 
+parameter with name 'onNavigateToTaskDetail' found.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:49:44 
+Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:49:52 
+Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:54:17 No 
+parameter with name 'onNavigateToProfile' found.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:57:17 No 
+parameter with name 'onNavigateToEarnings' found.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:60:17 No 
+parameter with name 'onNavigateToSchedule' found.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:60:17 No 
+value passed for parameter 'onNavigateToAuth'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:73:17 No 
+parameter with name 'assignmentId' found.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:74:17 No 
+parameter with name 'onBack' found.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:75:17 No 
+parameter with name 'onTaskCompleted' found.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/navigation/WorkerNavigation.kt:75:17 No 
+value passed for parameter 'onNavigateBack'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/features/worker/presentation/WorkerDashboard.kt:260:40 
+Unresolved reference 'displayName'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:22:36 
+Unresolved reference 'visitor'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:23:36 
+Unresolved reference 'camera'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:185:32 
+Unresolved reference 'id'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:185:36 
+Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:185:42 
+Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:194:13 
+Unresolved reference 'VisitorEntryScreen'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:205:13 
+Unresolved reference 'CameraScreen'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:206:37 
+Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:209:27 
+Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:238:55 
+Unresolved reference 'fillMaxSize'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:242:59 
+Unresolved reference 'fillMaxSize'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:255:57 
+Unresolved reference 'padding'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/navigation/SocietyAppNavigation.kt:260:57 
+Unresolved reference 'padding'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:8:28 
+Unresolved reference 'model'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:25:58 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:25:68 Cannot 
+infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:25:68 Argument 
+type mismatch: actual type is 'kotlin.collections.List<T>', but 'kotlin.collections.List<ERROR CLASS: Symbol not found for 
+Payment>' was expected.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:26:41 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:28:54 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:28:64 Cannot 
+infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:28:64 Argument 
+type mismatch: actual type is 'kotlin.collections.List<T>', but 'kotlin.collections.List<ERROR CLASS: Symbol not found for 
+Payment>' was expected.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:29:37 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:31:25 Property 
+delegate must have a 'getValue(PaymentViewModel, KMutableProperty1<*, *>)' method. None of the following functions is applicable:
+fun FloatState.getValue(thisObj: Any?, property: KProperty<*>): Float
+fun DoubleState.getValue(thisObj: Any?, property: KProperty<*>): Double
+fun IntState.getValue(thisObj: Any?, property: KProperty<*>): Int
+fun LongState.getValue(thisObj: Any?, property: KProperty<*>): Long
+fun <T> State<T>.getValue(thisObj: Any?, property: KProperty<*>): T
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:31:25 Property 
+delegate must have a 'setValue(PaymentViewModel, KMutableProperty1<PaymentViewModel, ERROR CLASS: Ambiguity: getValue, 
+[androidx/compose/runtime/getValue, androidx/compose/runtime/getValue, androidx/compose/runtime/getValue, 
+androidx/compose/runtime/getValue, androidx/compose/runtime/getValue]>, ERROR CLASS: Ambiguity: getValue, 
+[androidx/compose/runtime/getValue, androidx/compose/runtime/getValue, androidx/compose/runtime/getValue, 
+androidx/compose/runtime/getValue, androidx/compose/runtime/getValue])' method. None of the following functions is applicable:
+fun <T> MutableState<T>.setValue(thisObj: Any?, property: KProperty<*>, value: T): Unit
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:31:28 Cannot 
+infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:31:43 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:31:53 Null 
+cannot be a value of a non-null type 'T'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:59:32 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:69:34 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:184:47 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:185:35 Cannot 
+infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:185:35 
+Unresolved reference. None of the following candidates is applicable because of a receiver type mismatch:
+fun <T> Iterable<T>.filter(predicate: (T) -> Boolean): List<T>
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:185:42 Cannot 
+infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:185:47 
+Unresolved reference 'type'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:188:36 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:190:39 Cannot 
+infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:190:39 
+Unresolved reference. None of the following candidates is applicable because of a receiver type mismatch:
+fun <T> Iterable<T>.filter(predicate: (T) -> Boolean): List<T>
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:190:46 Cannot 
+infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:191:16 
+Unresolved reference 'dueDate'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:191:44 
+Unresolved reference 'status'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentViewModel.kt:196:47 
+Unresolved reference 'it'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:22:28 Unresolved 
+reference 'model'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:48:23 Smart cast 
+to 'TypeVariable(K)?' is impossible, because 'selectedPayment' is a delegated property.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:50:24 Unresolved 
+reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:143:28 Argument 
+type mismatch: actual type is 'kotlin.collections.List<T>', but 'kotlin.collections.List<ERROR CLASS: Symbol not found for 
+Payment>' was expected.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:143:40 Cannot 
+infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:143:40 
+Unresolved reference. None of the following candidates is applicable because of a receiver type mismatch:
+fun <T> Iterable<T>.filter(predicate: (T) -> Boolean): List<T>
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:143:47 Cannot 
+infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:143:52 
+Unresolved reference 'status'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:144:29 Argument 
+type mismatch: actual type is 'kotlin.Boolean', but 'kotlin.Boolean' was expected.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:145:28 Argument 
+type mismatch: actual type is 'androidx.compose.ui.Modifier', but 'androidx.compose.ui.Modifier' was expected.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:224:20 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:225:22 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:261:23 Argument 
+type mismatch: actual type is 'kotlin.collections.List<ERROR CLASS: Symbol not found for Payment>', but 'kotlin.Int' was expected.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:262:21 
+@Composable invocations can only happen from the context of a @Composable function
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:275:20 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:276:22 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:290:23 Argument 
+type mismatch: actual type is 'kotlin.collections.List<ERROR CLASS: Symbol not found for Payment>', but 'kotlin.Int' was expected.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:291:21 
+@Composable invocations can only happen from the context of a @Composable function
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:294:49 
+Unresolved reference 'status'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:304:20 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:318:23 Argument 
+type mismatch: actual type is 'kotlin.collections.List<ERROR CLASS: Symbol not found for Payment>', but 'kotlin.Int' was expected.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:319:21 
+@Composable invocations can only happen from the context of a @Composable function
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:328:14 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:348:40 
+Unresolved reference 'description'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:358:40 
+Unresolved reference 'type'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:369:43 
+Unresolved reference 'status'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:378:40 
+Unresolved reference 'status'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:380:47 
+Unresolved reference 'status'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:398:66 
+Unresolved reference 'amount'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:405:59 
+Unresolved reference 'dueDate'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:407:45 
+Unresolved reference 'dueDate'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:407:93 
+Unresolved reference 'status'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:429:14 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:446:36 
+Unresolved reference 'description'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:451:47 
+Unresolved reference 'updatedAt'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:455:25 
+Unresolved reference 'transactionId'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:455:40 Cannot 
+infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:455:46 Cannot 
+infer type for this parameter. Please specify it explicitly.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:465:58 
+Unresolved reference 'amount'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:476:14 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:478:16 
+Unresolved reference 'Payment'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:486:58 
+Unresolved reference 'description'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:487:51 
+Unresolved reference 'type'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:488:79 
+Unresolved reference 'amount'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:489:66 
+Unresolved reference 'dueDate'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:490:53 
+Unresolved reference 'status'.
+e: file:///E:/society%20management%20app/app/src/main/java/com/societyapp/presentation/payments/PaymentsScreen.kt:494:25 
+Unresolved reference 'status'.
+
+FAILURE: Build failed with an exception.
+19 actionable tasks: 2 executed, 17 up-to-date
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing 
+org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 18s

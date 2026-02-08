@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Provider Paths for FileProvider
+    Defines paths that can be shared between apps via FileProvider
+-->
+<paths>
+    <!-- External storage paths -->
+    <external-path 
+        name="external_files" 
+        path="." />
+    
+    <!-- External cache paths -->
+    <external-cache-path 
+        name="external_cache" 
+        path="." />
+    
+    <!-- Internal cache paths -->
+    <cache-path 
+        name="cache" 
+        path="." />
+    
+    <!-- Internal files paths -->
+    <files-path 
+        name="files" 
+        path="." />
+    
+    <!-- Photos and media -->
+    <external-files-path 
+        name="photos" 
+        path="Pictures" />
+    
+    <!-- Camera captures -->
+    <external-files-path 
+        name="camera" 
+        path="Camera" />
+        
+</paths>
