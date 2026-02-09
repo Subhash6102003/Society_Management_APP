@@ -21,7 +21,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class DatabaseModule_ProvideAnnouncementDaoFactory implements Factory<AnnouncementDao> {
   private final Provider<SocietyDatabase> databaseProvider;

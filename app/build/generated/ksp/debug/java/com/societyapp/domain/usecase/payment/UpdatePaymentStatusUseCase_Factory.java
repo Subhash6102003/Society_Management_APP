@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class UpdatePaymentStatusUseCase_Factory implements Factory<UpdatePaymentStatusUseCase> {
   private final Provider<PaymentRepository> paymentRepositoryProvider;

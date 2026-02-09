@@ -1,29 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.societyapp-mergeDebugResources-96:/values-v23/values-v23.xml",
+            "outputFile": "com.societyapp-mergeDebugResources-83:/values-v23/values-v23.xml",
             "map": [
                 {
-                    "source": "E:\\.gradle\\caches\\8.11.1\\transforms\\98391d490abedfd0a97858df74d9f84e\\transformed\\cardview-1.0.0\\res\\values-v23\\values-v23.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endLines": "4",
-                        "endColumns": "12",
-                        "endOffsets": "200"
-                    },
-                    "to": {
-                        "startLines": "50",
-                        "startColumns": "4",
-                        "startOffsets": "3232",
-                        "endLines": "52",
-                        "endColumns": "12",
-                        "endOffsets": "3377"
-                    }
-                },
-                {
-                    "source": "E:\\.gradle\\caches\\8.11.1\\transforms\\4556b4007b50797fc71b501b40687753\\transformed\\material-1.9.0\\res\\values-v23\\values-v23.xml",
+                    "source": "C:\\Users\\Shobhit Kumar\\.gradle\\caches\\8.10.2\\transforms\\6913df82a9a1871dcdee611cb4d47985\\transformed\\material-1.9.0\\res\\values-v23\\values-v23.xml",
                     "from": {
                         "startLines": "2,5,8,13,17,20,23,26,31,34,38",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
@@ -42,7 +23,26 @@
                     }
                 },
                 {
-                    "source": "E:\\.gradle\\caches\\8.11.1\\transforms\\8b43e050c6d0cc870451c434fb426846\\transformed\\appcompat-1.6.1\\res\\values-v23\\values-v23.xml",
+                    "source": "C:\\Users\\Shobhit Kumar\\.gradle\\caches\\8.10.2\\transforms\\ae0e086e403c1e58f5d041effa1b09b9\\transformed\\cardview-1.0.0\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "200"
+                    },
+                    "to": {
+                        "startLines": "50",
+                        "startColumns": "4",
+                        "startOffsets": "3232",
+                        "endLines": "52",
+                        "endColumns": "12",
+                        "endOffsets": "3377"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Shobhit Kumar\\.gradle\\caches\\8.10.2\\transforms\\2c06eec10cc8c4c1298b8cff6e977473\\transformed\\appcompat-1.6.1\\res\\values-v23\\values-v23.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,20,34,35,36,39,43,44,45,46",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4",

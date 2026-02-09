@@ -374,12 +374,12 @@ private fun MoreContent(
 }
 
 // Helper Composables
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun QuickActionCard(action: QuickAction) {
     Card(
-        modifier = Modifier
-            .width(120.dp)
-            .clickable { action.onClick() },
+        onClick = { action.onClick() },
+        modifier = Modifier.width(120.dp),
         colors = CardDefaults.cardColors(
             containerColor = MaterialTheme.colorScheme.surfaceVariant
         )
@@ -625,6 +625,7 @@ private fun AnnouncementCard(
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun SettingsItem(
     title: String,
@@ -632,9 +633,8 @@ private fun SettingsItem(
     onClick: () -> Unit
 ) {
     Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clickable { onClick() }
+        onClick = onClick,
+        modifier = Modifier.fillMaxWidth()
     ) {
         Row(
             modifier = Modifier.padding(16.dp),

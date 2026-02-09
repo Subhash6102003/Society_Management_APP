@@ -1,3 +1,4 @@
+@file:OptIn(ExperimentalMaterial3Api::class)
 package com.societyapp.features.payment.presentation
 
 import androidx.compose.foundation.layout.*
@@ -15,28 +16,26 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
+import com.societyapp.presentation.payments.PaymentUiState
+import com.societyapp.presentation.payments.PaymentViewModel
 import com.societyapp.features.payment.domain.entity.*
-import com.societyapp.features.payment.domain.repository.*
 import java.text.NumberFormat
 import java.text.SimpleDateFormat
 import java.util.*
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PaymentScreen(
     userId: String,
     onNavigateBack: () -> Unit,
     viewModel: PaymentViewModel = hiltViewModel()
 ) {
-    val uiState: PaymentUiState by viewModel.uiState
-    val filteredPayments by viewModel.filteredPayments.collectAsState()
-    val paymentSummary by viewModel.paymentSummary.collectAsState()
+    val uiState: PaymentUiState by viewModel.uiState.collectAsState()
     val pendingPayments by viewModel.pendingPayments.collectAsState()
-    
+    val allPayments by viewModel.allPayments.collectAsState()
+
     LaunchedEffect(userId) {
-        viewModel.loadUserPayments(userId)
+        viewModel.loadPayments(userId)
     }
 
     // Show error snackbar
@@ -66,13 +65,13 @@ fun PaymentScreen(
                     contentDescription = "Back"
                 )
             }
-            
+
             Text(
                 text = "Payments",
                 style = MaterialTheme.typography.headlineMedium,
                 fontWeight = FontWeight.Bold
             )
-            
+
             IconButton(onClick = { /* Filter/Sort menu */ }) {
                 Icon(
                     imageVector = Icons.Default.FilterList,
@@ -90,7 +89,7 @@ fun PaymentScreen(
                     CircularProgressIndicator()
                 }
             }
-            
+
             else -> {
                 LazyColumn(
                     verticalArrangement = Arrangement.spacedBy(16.dp)
@@ -98,11 +97,11 @@ fun PaymentScreen(
                     // Payment Summary Card
                     item {
                         PaymentSummaryCard(
-                            summary = paymentSummary,
+                            payments = allPayments,
                             modifier = Modifier.fillMaxWidth()
                         )
                     }
-                    
+
                     // Quick Actions
                     if (pendingPayments.isNotEmpty()) {
                         item {
@@ -113,7 +112,7 @@ fun PaymentScreen(
                             )
                         }
                     }
-                    
+
                     // Recent Payments Header
                     item {
                         Row(
@@ -126,7 +125,7 @@ fun PaymentScreen(
                                 style = MaterialTheme.typography.titleLarge,
                                 fontWeight = FontWeight.SemiBold
                             )
-                            
+
                             TextButton(
                                 onClick = { /* Show all payments */ }
                             ) {
@@ -134,21 +133,18 @@ fun PaymentScreen(
                             }
                         }
                     }
-                    
+
                     // Payment List
-                    if (filteredPayments.isEmpty()) {
+                    if (allPayments.isEmpty()) {
                         item {
                             EmptyPaymentsCard()
                         }
                     } else {
-                        items(filteredPayments.take(10)) { payment ->
+                        items(allPayments.take(10)) { payment ->
                             PaymentCard(
                                 payment = payment,
                                 onClick = { viewModel.selectPayment(payment) },
-                                onPayNow = { 
-                                    viewModel.getAvailablePaymentMethods(payment.finalAmount)
-                                    // Navigate to payment methods
-                                }
+                                onPayNow = { viewModel.initiatePayment(payment) }
                             )
                         }
                     }
@@ -156,25 +152,25 @@ fun PaymentScreen(
             }
         }
     }
-    
+
     // Payment Method Bottom Sheet
-    uiState.selectedPayment?.let { payment ->
-        PaymentMethodBottomSheet(
-            payment = payment,
-            availableMethods = uiState.availablePaymentMethods,
-            onDismiss = { viewModel.clearSelection() },
-            onMethodSelected = { method ->
-                viewModel.initiatePayment(payment.id, method)
-            }
-        )
+    uiState.paymentOrderId?.let { orderId ->
+        viewModel.selectedPayment?.let { payment ->
+            // In a real app, you'd launch Razorpay here
+        }
     }
 }
 
 @Composable
 private fun PaymentSummaryCard(
-    summary: PaymentSummary,
+    payments: List<PaymentEntity>,
     modifier: Modifier = Modifier
 ) {
+    val summary = payments.groupBy { it.status }.mapValues { entry -> entry.value.sumOf { it.amount } }
+    val totalAmount = payments.sumOf { it.amount }
+    val pendingAmount = summary[PaymentStatus.PENDING] ?: 0.0
+    val completedAmount = summary[PaymentStatus.COMPLETED] ?: 0.0
+
     Card(
         modifier = modifier,
         colors = CardDefaults.cardColors(
@@ -192,31 +188,31 @@ private fun PaymentSummaryCard(
                 fontWeight = FontWeight.SemiBold,
                 color = MaterialTheme.colorScheme.onPrimaryContainer
             )
-            
+
             Spacer(modifier = Modifier.height(12.dp))
-            
+
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceEvenly
             ) {
                 SummaryItem(
                     title = "Total",
-                    amount = summary.totalAmount,
-                    count = summary.totalCount,
+                    amount = totalAmount,
+                    count = payments.size,
                     color = MaterialTheme.colorScheme.onPrimaryContainer
                 )
-                
+
                 SummaryItem(
                     title = "Pending",
-                    amount = summary.pendingAmount,
-                    count = summary.pendingCount,
+                    amount = pendingAmount,
+                    count = payments.count { it.status == PaymentStatus.PENDING },
                     color = MaterialTheme.colorScheme.error
                 )
-                
+
                 SummaryItem(
                     title = "Paid",
-                    amount = summary.completedAmount,
-                    count = summary.completedCount,
+                    amount = completedAmount,
+                    count = payments.count { it.status == PaymentStatus.COMPLETED },
                     color = Color(0xFF4CAF50)
                 )
             }
@@ -285,9 +281,9 @@ private fun QuickActionsCard(
                     color = MaterialTheme.colorScheme.onErrorContainer
                 )
             }
-            
+
             Spacer(modifier = Modifier.height(12.dp))
-            
+
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
@@ -301,7 +297,7 @@ private fun QuickActionsCard(
                 ) {
                     Text("Pay All")
                 }
-                
+
                 OutlinedButton(
                     onClick = onSetupAutoPay,
                     modifier = Modifier.weight(1f)
@@ -340,13 +336,13 @@ private fun PaymentCard(
                     modifier = Modifier.weight(1f)
                 ) {
                     Text(
-                        text = payment.paymentType.displayName,
+                        text = payment.paymentType.name,
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.SemiBold,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
-                    
+
                     Text(
                         text = payment.description,
                         style = MaterialTheme.typography.bodyMedium,
@@ -354,9 +350,9 @@ private fun PaymentCard(
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis
                     )
-                    
+
                     Spacer(modifier = Modifier.height(8.dp))
-                    
+
                     Row(
                         verticalAlignment = Alignment.CenterVertically
                     ) {
@@ -374,12 +370,12 @@ private fun PaymentCard(
                         )
                     }
                 }
-                
+
                 Column(
                     horizontalAlignment = Alignment.End
                 ) {
                     Text(
-                        text = formatCurrency(payment.finalAmount),
+                        text = formatCurrency(payment.amount),
                         style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.Bold,
                         color = when (payment.status) {
@@ -389,20 +385,20 @@ private fun PaymentCard(
                             else -> MaterialTheme.colorScheme.onSurface
                         }
                     )
-                    
+
                     PaymentStatusChip(status = payment.status)
                 }
             }
-            
+
             if (payment.status == PaymentStatus.PENDING || payment.status == PaymentStatus.OVERDUE) {
                 Spacer(modifier = Modifier.height(12.dp))
-                
+
                 Button(
                     onClick = onPayNow,
                     modifier = Modifier.fillMaxWidth(),
                     colors = ButtonDefaults.buttonColors(
-                        containerColor = if (payment.status == PaymentStatus.OVERDUE) 
-                            MaterialTheme.colorScheme.error 
+                        containerColor = if (payment.status == PaymentStatus.OVERDUE)
+                            MaterialTheme.colorScheme.error
                         else MaterialTheme.colorScheme.primary
                     )
                 ) {
@@ -428,13 +424,13 @@ private fun PaymentStatusChip(status: PaymentStatus) {
         PaymentStatus.FAILED -> MaterialTheme.colorScheme.errorContainer to MaterialTheme.colorScheme.error
         else -> MaterialTheme.colorScheme.surfaceVariant to MaterialTheme.colorScheme.onSurfaceVariant
     }
-    
+
     Surface(
         shape = RoundedCornerShape(12.dp),
         color = containerColor
     ) {
         Text(
-            text = status.displayName,
+            text = status.name,
             modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
             style = MaterialTheme.typography.labelSmall,
             color = contentColor,
@@ -463,16 +459,16 @@ private fun EmptyPaymentsCard() {
                 modifier = Modifier.size(64.dp),
                 tint = MaterialTheme.colorScheme.onSurfaceVariant
             )
-            
+
             Spacer(modifier = Modifier.height(16.dp))
-            
+
             Text(
                 text = "No Payments Found",
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.SemiBold,
                 textAlign = TextAlign.Center
             )
-            
+
             Text(
                 text = "All your payment history will appear here",
                 style = MaterialTheme.typography.bodyMedium,
@@ -482,112 +478,6 @@ private fun EmptyPaymentsCard() {
             )
         }
     }
-}
-
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-private fun PaymentMethodBottomSheet(
-    payment: PaymentEntity,
-    availableMethods: List<PaymentMethodInfo>,
-    onDismiss: () -> Unit,
-    onMethodSelected: (PaymentMethod) -> Unit
-) {
-    ModalBottomSheet(
-        onDismissRequest = onDismiss
-    ) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(16.dp)
-        ) {
-            Text(
-                text = "Select Payment Method",
-                style = MaterialTheme.typography.titleLarge,
-                fontWeight = FontWeight.Bold,
-                modifier = Modifier.padding(bottom = 16.dp)
-            )
-            
-            Text(
-                text = "Amount: ${formatCurrency(payment.finalAmount)}",
-                style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.padding(bottom = 16.dp)
-            )
-            
-            availableMethods.forEach { methodInfo ->
-                PaymentMethodItem(
-                    methodInfo = methodInfo,
-                    onClick = { onMethodSelected(methodInfo.method) }
-                )
-            }
-            
-            Spacer(modifier = Modifier.height(16.dp))
-        }
-    }
-}
-
-@Composable
-private fun PaymentMethodItem(
-    methodInfo: PaymentMethodInfo,
-    onClick: () -> Unit
-) {
-    Card(
-        onClick = onClick,
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(vertical = 4.dp)
-    ) {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(16.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Icon(
-                imageVector = getPaymentMethodIcon(methodInfo.method),
-                contentDescription = null,
-                modifier = Modifier.size(32.dp)
-            )
-            
-            Spacer(modifier = Modifier.width(16.dp))
-            
-            Column(
-                modifier = Modifier.weight(1f)
-            ) {
-                Text(
-                    text = methodInfo.method.displayName,
-                    style = MaterialTheme.typography.titleMedium,
-                    fontWeight = FontWeight.SemiBold
-                )
-                
-                if (methodInfo.processingFee > 0) {
-                    Text(
-                        text = "Fee: ${formatCurrency(methodInfo.processingFee)}",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-                }
-            }
-            
-            Icon(
-                imageVector = Icons.Default.ChevronRight,
-                contentDescription = null
-            )
-        }
-    }
-}
-
-private fun getPaymentMethodIcon(method: PaymentMethod) = when (method) {
-    PaymentMethod.UPI -> Icons.Default.QrCode
-    PaymentMethod.CREDIT_CARD -> Icons.Default.CreditCard
-    PaymentMethod.DEBIT_CARD -> Icons.Default.CreditCard
-    PaymentMethod.NET_BANKING -> Icons.Default.AccountBalance
-    PaymentMethod.WALLET -> Icons.Default.Wallet
-    PaymentMethod.CASH -> Icons.Default.Money
-    PaymentMethod.CHEQUE -> Icons.Default.Receipt
-    PaymentMethod.BANK_TRANSFER -> Icons.Default.AccountBalance
-    PaymentMethod.EMI -> Icons.Default.Payment
-    PaymentMethod.AUTO_DEBIT -> Icons.Default.AutoMode
 }
 
 private fun formatCurrency(amount: Double): String {

@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class GetNearbyWorkersUseCase_Factory implements Factory<GetNearbyWorkersUseCase> {
   private final Provider<WorkerRepository> workerRepositoryProvider;

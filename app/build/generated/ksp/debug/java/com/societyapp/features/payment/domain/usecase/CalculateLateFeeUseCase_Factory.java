@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class CalculateLateFeeUseCase_Factory implements Factory<CalculateLateFeeUseCase> {
   private final Provider<PaymentRepository> paymentRepositoryProvider;

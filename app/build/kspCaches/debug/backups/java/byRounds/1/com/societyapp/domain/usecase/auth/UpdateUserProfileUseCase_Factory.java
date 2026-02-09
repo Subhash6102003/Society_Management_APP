@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class UpdateUserProfileUseCase_Factory implements Factory<UpdateUserProfileUseCase> {
   private final Provider<UserRepository> userRepositoryProvider;

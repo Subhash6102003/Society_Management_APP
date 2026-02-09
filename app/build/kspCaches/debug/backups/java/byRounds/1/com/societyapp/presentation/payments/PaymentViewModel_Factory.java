@@ -1,6 +1,6 @@
 package com.societyapp.presentation.payments;
 
-import com.societyapp.data.repository.PaymentRepository;
+import com.societyapp.features.payment.domain.repository.PaymentRepository;
 import dagger.internal.DaggerGenerated;
 import dagger.internal.Factory;
 import dagger.internal.QualifierMetadata;
@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class PaymentViewModel_Factory implements Factory<PaymentViewModel> {
   private final Provider<PaymentRepository> paymentRepositoryProvider;

@@ -20,7 +20,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class AuthViewModel_Factory implements Factory<AuthViewModel> {
   private final Provider<UserRepository> userRepositoryProvider;

@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class AddMeterReadingUseCase_Factory implements Factory<AddMeterReadingUseCase> {
   private final Provider<PaymentRepository> paymentRepositoryProvider;

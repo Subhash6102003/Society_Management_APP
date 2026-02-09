@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class VisitorRepository_Factory implements Factory<VisitorRepository> {
   private final Provider<VisitorDao> visitorDaoProvider;

@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class SignOutUserUseCase_Factory implements Factory<SignOutUserUseCase> {
   private final Provider<UserRepository> userRepositoryProvider;

@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class PauseTaskUseCase_Factory implements Factory<PauseTaskUseCase> {
   private final Provider<WorkerRepository> workerRepositoryProvider;

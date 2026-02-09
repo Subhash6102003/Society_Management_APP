@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class ProcessRefundUseCase_Factory implements Factory<ProcessRefundUseCase> {
   private final Provider<PaymentRepository> paymentRepositoryProvider;

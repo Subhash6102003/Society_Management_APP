@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class GetTaskHistoryUseCase_Factory implements Factory<GetTaskHistoryUseCase> {
   private final Provider<WorkerRepository> workerRepositoryProvider;

@@ -3,14 +3,14 @@ plugins {
     id 'org.jetbrains.kotlin.android'
     id 'org.jetbrains.kotlin.plugin.compose'
     id 'com.google.devtools.ksp'
-    id 'dagger.hilt.android.plugin'
+    id 'com.google.dagger.hilt.android'
     id 'com.google.gms.google-services'
     id 'kotlin-parcelize'
 }
 
 android {
     namespace 'com.societyapp'
-    compileSdk 34
+    compileSdk 35
 
     defaultConfig {
         applicationId "com.societyapp"
@@ -52,6 +52,11 @@ android {
 }
 
 dependencies {
+    implementation 'androidx.lifecycle:lifecycle-runtime-compose:2.10.0'
+    implementation 'androidx.compose.runtime:runtime:1.10.2'
+
+    // Note: hilt_version is defined in the top-level build.gradle ext block
+    def compose_bom_version = "2023.10.01"
     
     // Compose BOM - automatically manages Compose versions
     implementation platform("androidx.compose:compose-bom:$compose_bom_version")

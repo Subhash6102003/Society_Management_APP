@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class UploadTaskImageUseCase_Factory implements Factory<UploadTaskImageUseCase> {
   private final Provider<WorkerRepository> workerRepositoryProvider;

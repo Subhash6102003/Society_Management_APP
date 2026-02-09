@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class WorkerCheckInOutUseCase_Factory implements Factory<WorkerCheckInOutUseCase> {
   private final Provider<WorkerRepository> workerRepositoryProvider;

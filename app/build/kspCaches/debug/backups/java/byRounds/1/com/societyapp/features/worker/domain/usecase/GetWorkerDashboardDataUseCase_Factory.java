@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class GetWorkerDashboardDataUseCase_Factory implements Factory<GetWorkerDashboardDataUseCase> {
   private final Provider<WorkerRepository> workerRepositoryProvider;

@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class SchedulePaymentReminderUseCase_Factory implements Factory<SchedulePaymentReminderUseCase> {
   private final Provider<PaymentRepository> paymentRepositoryProvider;

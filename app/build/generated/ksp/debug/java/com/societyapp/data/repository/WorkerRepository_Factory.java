@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class WorkerRepository_Factory implements Factory<WorkerRepository> {
   private final Provider<WorkerDao> workerDaoProvider;

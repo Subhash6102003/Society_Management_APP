@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class CompleteTaskUseCase_Factory implements Factory<CompleteTaskUseCase> {
   private final Provider<WorkerRepository> workerRepositoryProvider;

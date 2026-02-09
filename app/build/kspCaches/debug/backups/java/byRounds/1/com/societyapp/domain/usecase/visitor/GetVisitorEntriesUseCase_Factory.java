@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class GetVisitorEntriesUseCase_Factory implements Factory<GetVisitorEntriesUseCase> {
   private final Provider<VisitorRepository> visitorRepositoryProvider;

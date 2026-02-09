@@ -19,7 +19,9 @@ import javax.annotation.processing.Generated;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class FirebaseModule_ProvideFirebaseStorageFactory implements Factory<FirebaseStorage> {
   @Override

@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class RequestEmergencyAssistanceUseCase_Factory implements Factory<RequestEmergencyAssistanceUseCase> {
   private final Provider<WorkerRepository> workerRepositoryProvider;

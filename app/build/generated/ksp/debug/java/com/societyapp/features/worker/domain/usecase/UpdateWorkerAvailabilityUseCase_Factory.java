@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class UpdateWorkerAvailabilityUseCase_Factory implements Factory<UpdateWorkerAvailabilityUseCase> {
   private final Provider<WorkerRepository> workerRepositoryProvider;

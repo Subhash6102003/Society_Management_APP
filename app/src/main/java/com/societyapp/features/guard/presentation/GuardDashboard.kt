@@ -1,3 +1,4 @@
+@file:OptIn(ExperimentalMaterial3Api::class)
 package com.societyapp.features.guard.presentation
 
 import androidx.compose.foundation.background
@@ -19,7 +20,6 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import com.societyapp.features.auth.presentation.AuthViewModel
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun GuardDashboard(
     onNavigateToAuth: () -> Unit,

@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class CancelPaymentUseCase_Factory implements Factory<CancelPaymentUseCase> {
   private final Provider<PaymentRepository> paymentRepositoryProvider;

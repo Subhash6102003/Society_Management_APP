@@ -2,6 +2,7 @@ package com.societyapp;
 
 import com.societyapp.di.DatabaseModule;
 import com.societyapp.di.FirebaseModule;
+import com.societyapp.di.RepositoryModule;
 import com.societyapp.features.auth.presentation.AuthViewModel_HiltModules;
 import com.societyapp.features.payment.presentation.PaymentViewModel_HiltModules;
 import com.societyapp.features.visitor.presentation.VisitorViewModel_HiltModules;
@@ -37,6 +38,7 @@ import dagger.hilt.android.internal.managers.FragmentComponentManager;
 import dagger.hilt.android.internal.managers.HiltWrapper_ActivityRetainedComponentManager_ActivityRetainedComponentBuilderEntryPoint;
 import dagger.hilt.android.internal.managers.HiltWrapper_ActivityRetainedComponentManager_ActivityRetainedLifecycleEntryPoint;
 import dagger.hilt.android.internal.managers.HiltWrapper_ActivityRetainedComponentManager_LifecycleModule;
+import dagger.hilt.android.internal.managers.HiltWrapper_SavedStateHandleModule;
 import dagger.hilt.android.internal.managers.ServiceComponentManager;
 import dagger.hilt.android.internal.managers.ViewComponentManager;
 import dagger.hilt.android.internal.modules.ApplicationContextModule;
@@ -125,6 +127,7 @@ public final class SocietyApplication_HiltComponents {
           DatabaseModule.class,
           FirebaseModule.class,
           HiltWrapper_FragmentGetContextFix_FragmentGetContextFixModule.class,
+          RepositoryModule.class,
           ActivityRetainedCBuilderModule.class,
           ServiceCBuilderModule.class
       }
@@ -151,6 +154,7 @@ public final class SocietyApplication_HiltComponents {
       modules = {
           AuthViewModel_HiltModules.KeyModule.class,
           HiltWrapper_ActivityRetainedComponentManager_LifecycleModule.class,
+          HiltWrapper_SavedStateHandleModule.class,
           PaymentViewModel_HiltModules.KeyModule.class,
           com.societyapp.presentation.payments.PaymentViewModel_HiltModules.KeyModule.class,
           ActivityCBuilderModule.class,

@@ -5,7 +5,10 @@
     <!-- Camera Permissions -->
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-feature android:name="android.hardware.camera.any" />
-    
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
     <!-- Internet & Network -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
@@ -47,12 +50,12 @@
             </intent-filter>
         </activity>
         
-        <!-- Camera Activity -->
+<!--         Camera Activity-->
         <activity
             android:name=".features.visitor.presentation.CameraActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
-        
+
         <!-- Firebase Messaging Service -->
         <service
             android:name=".utils.FirebaseMessagingService"
@@ -72,6 +75,7 @@
                 android:name="android.support.FILE_PROVIDER_PATHS"
                 android:resource="@xml/provider_paths" />
         </provider>
+
     </application>
 
 </manifest>

@@ -1,100 +1,87 @@
-com.societyapp-jetified-lifecycle-viewmodel-ktx-2.8.3-0 E:\.gradle\caches\8.11.1\transforms\01509ee38a713a899e1e87bc0e09a804\transformed\jetified-lifecycle-viewmodel-ktx-2.8.3\res
-com.societyapp-jetified-material-ripple-release-1 E:\.gradle\caches\8.11.1\transforms\019896a8a89907832d1284ea0de790e4\transformed\jetified-material-ripple-release\res
-com.societyapp-jetified-material-release-2 E:\.gradle\caches\8.11.1\transforms\0ae6040a0a48fce0d4c7bad6ce9ffea9\transformed\jetified-material-release\res
-com.societyapp-jetified-ui-util-release-3 E:\.gradle\caches\8.11.1\transforms\0cc7a2157c3ecfc427a8d4640135d131\transformed\jetified-ui-util-release\res
-com.societyapp-jetified-runtime-release-4 E:\.gradle\caches\8.11.1\transforms\0de21b04a826cd8ba23af86525edf641\transformed\jetified-runtime-release\res
-com.societyapp-jetified-play-services-auth-17.0.0-5 E:\.gradle\caches\8.11.1\transforms\121a6c0b1474ed835a492f7c991fc952\transformed\jetified-play-services-auth-17.0.0\res
-com.societyapp-sqlite-framework-2.4.0-6 E:\.gradle\caches\8.11.1\transforms\19ee75491a5fa1cbbe0423ac83eeb502\transformed\sqlite-framework-2.4.0\res
-com.societyapp-jetified-coil-base-2.5.0-7 E:\.gradle\caches\8.11.1\transforms\1c8db48d75a4a588b1c7777ef7f96f80\transformed\jetified-coil-base-2.5.0\res
-com.societyapp-databinding-runtime-8.10.1-8 E:\.gradle\caches\8.11.1\transforms\218039e92b3ed85f2521de1167604a0f\transformed\databinding-runtime-8.10.1\res
-com.societyapp-jetified-ui-graphics-release-9 E:\.gradle\caches\8.11.1\transforms\21c1f60bd636f8543172373ec993a02a\transformed\jetified-ui-graphics-release\res
-com.societyapp-jetified-runtime-saveable-release-10 E:\.gradle\caches\8.11.1\transforms\24d7ed163a2ceaacab3fa2411e721c96\transformed\jetified-runtime-saveable-release\res
-com.societyapp-jetified-profileinstaller-1.3.1-11 E:\.gradle\caches\8.11.1\transforms\2682bfd6ffd0b16f4075295f399fae8f\transformed\jetified-profileinstaller-1.3.1\res
-com.societyapp-recyclerview-1.1.0-12 E:\.gradle\caches\8.11.1\transforms\29737cc75e16f13dfcdd92cca65bec05\transformed\recyclerview-1.1.0\res
-com.societyapp-jetified-firebase-common-20.4.2-13 E:\.gradle\caches\8.11.1\transforms\2add159f7ef779c7d45390122c652485\transformed\jetified-firebase-common-20.4.2\res
-com.societyapp-jetified-emoji2-1.3.0-14 E:\.gradle\caches\8.11.1\transforms\2c3f58dee3ef00a8f26c084beaf745fc\transformed\jetified-emoji2-1.3.0\res
-com.societyapp-jetified-play-services-basement-18.3.0-15 E:\.gradle\caches\8.11.1\transforms\2dd11702fce16cb0e8e72ce836ef025f\transformed\jetified-play-services-basement-18.3.0\res
-com.societyapp-jetified-animation-core-release-16 E:\.gradle\caches\8.11.1\transforms\2ec6fe75083b30980a31129274322fa2\transformed\jetified-animation-core-release\res
-com.societyapp-jetified-activity-compose-1.8.2-17 E:\.gradle\caches\8.11.1\transforms\367c7d5b2adb4762d161f25623d5e97b\transformed\jetified-activity-compose-1.8.2\res
-com.societyapp-jetified-ui-unit-release-18 E:\.gradle\caches\8.11.1\transforms\3854fc3c0a69e9e9c9a0cdc7f92f9c56\transformed\jetified-ui-unit-release\res
-com.societyapp-sqlite-2.4.0-19 E:\.gradle\caches\8.11.1\transforms\39486bd5120b58c94294840c19f720b2\transformed\sqlite-2.4.0\res
-com.societyapp-jetified-appcompat-resources-1.6.1-20 E:\.gradle\caches\8.11.1\transforms\39e7bd086257d5e0a73be118a073c865\transformed\jetified-appcompat-resources-1.6.1\res
-com.societyapp-jetified-lifecycle-runtime-compose-release-21 E:\.gradle\caches\8.11.1\transforms\403e0ac3c5e39a2eb7f229cdefd69fca\transformed\jetified-lifecycle-runtime-compose-release\res
-com.societyapp-material-1.9.0-22 E:\.gradle\caches\8.11.1\transforms\4556b4007b50797fc71b501b40687753\transformed\material-1.9.0\res
-com.societyapp-jetified-emoji2-views-helper-1.3.0-23 E:\.gradle\caches\8.11.1\transforms\46ed327dc0c5f557fe61d1c7c61bcbcb\transformed\jetified-emoji2-views-helper-1.3.0\res
-com.societyapp-jetified-startup-runtime-1.1.1-24 E:\.gradle\caches\8.11.1\transforms\4bbb99205feea2738ce9e0f41d1e285f\transformed\jetified-startup-runtime-1.1.1\res
-com.societyapp-jetified-camera-camera2-1.3.1-25 E:\.gradle\caches\8.11.1\transforms\4bd7a4a531ff34a86c825b5d8310af01\transformed\jetified-camera-camera2-1.3.1\res
-com.societyapp-jetified-camera-video-1.3.1-26 E:\.gradle\caches\8.11.1\transforms\4ff9b827719da06d351ec24b80c5ceff\transformed\jetified-camera-video-1.3.1\res
-com.societyapp-jetified-firebase-messaging-23.4.1-27 E:\.gradle\caches\8.11.1\transforms\52461cd979659ee8d4a981a6ad5990cf\transformed\jetified-firebase-messaging-23.4.1\res
-com.societyapp-jetified-ui-test-manifest-1.7.4-28 E:\.gradle\caches\8.11.1\transforms\53aec6dec074b81bae2798cbdfef352d\transformed\jetified-ui-test-manifest-1.7.4\res
-com.societyapp-jetified-hilt-navigation-1.1.0-29 E:\.gradle\caches\8.11.1\transforms\560b55b3cb87ddddf9dcd5c1d886d27e\transformed\jetified-hilt-navigation-1.1.0\res
-com.societyapp-jetified-room-ktx-2.6.1-30 E:\.gradle\caches\8.11.1\transforms\5a0f128821976e1042b8afaa9b132c5d\transformed\jetified-room-ktx-2.6.1\res
-com.societyapp-jetified-lifecycle-service-2.8.3-31 E:\.gradle\caches\8.11.1\transforms\64b387f7ad6de120da432922a20e9d01\transformed\jetified-lifecycle-service-2.8.3\res
-com.societyapp-jetified-customview-poolingcontainer-1.0.0-32 E:\.gradle\caches\8.11.1\transforms\69d80987044f03a7f4faa4ddb9aad1d1\transformed\jetified-customview-poolingcontainer-1.0.0\res
-com.societyapp-coordinatorlayout-1.1.0-33 E:\.gradle\caches\8.11.1\transforms\6bd949fa59c5f50c31dc9b81fe6c79a0\transformed\coordinatorlayout-1.1.0\res
-com.societyapp-jetified-viewpager2-1.0.0-34 E:\.gradle\caches\8.11.1\transforms\6f8ae61aafb6c1cddff6ec0d5624c9f1\transformed\jetified-viewpager2-1.0.0\res
-com.societyapp-core-1.13.1-35 E:\.gradle\caches\8.11.1\transforms\70b97f80759c86ec7d192b900bf5baa6\transformed\core-1.13.1\res
-com.societyapp-jetified-lifecycle-viewmodel-savedstate-2.8.3-36 E:\.gradle\caches\8.11.1\transforms\74ba086159bc17b7c216fdd227962bcf\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.3\res
-com.societyapp-jetified-animation-release-37 E:\.gradle\caches\8.11.1\transforms\7653addc92404acfa430d969f7ab60a6\transformed\jetified-animation-release\res
-com.societyapp-constraintlayout-2.0.1-38 E:\.gradle\caches\8.11.1\transforms\7973f898ed6a1e6b6ad2d1d34f5d467f\transformed\constraintlayout-2.0.1\res
-com.societyapp-jetified-lifecycle-livedata-core-ktx-2.8.3-39 E:\.gradle\caches\8.11.1\transforms\7c2e2cd8ecfcfc6c1f7e479bd4c9cf99\transformed\jetified-lifecycle-livedata-core-ktx-2.8.3\res
-com.societyapp-lifecycle-livedata-core-2.8.3-40 E:\.gradle\caches\8.11.1\transforms\7c99e3e5a1efd8f7b3d2a27eac256c46\transformed\lifecycle-livedata-core-2.8.3\res
-com.societyapp-jetified-material3-release-41 E:\.gradle\caches\8.11.1\transforms\7f276b7b11682f0d407e27c477a54645\transformed\jetified-material3-release\res
-com.societyapp-jetified-activity-ktx-1.8.2-42 E:\.gradle\caches\8.11.1\transforms\83b536504595628089ad1c75bb7580ec\transformed\jetified-activity-ktx-1.8.2\res
-com.societyapp-navigation-common-ktx-2.7.6-43 E:\.gradle\caches\8.11.1\transforms\88b7fb9c95691e80af3f7f4bde09a56b\transformed\navigation-common-ktx-2.7.6\res
-com.societyapp-jetified-play-services-wallet-18.1.3-44 E:\.gradle\caches\8.11.1\transforms\88f1df1782599c57f9e433b33e0cb5fd\transformed\jetified-play-services-wallet-18.1.3\res
-com.societyapp-appcompat-1.6.1-45 E:\.gradle\caches\8.11.1\transforms\8b43e050c6d0cc870451c434fb426846\transformed\appcompat-1.6.1\res
-com.societyapp-jetified-ads-adservices-java-1.0.0-beta05-46 E:\.gradle\caches\8.11.1\transforms\8e3c885f3ec4c1d93dfc925abd398c3e\transformed\jetified-ads-adservices-java-1.0.0-beta05\res
-com.societyapp-jetified-ui-release-47 E:\.gradle\caches\8.11.1\transforms\91db7861943774c947db1e057436c4da\transformed\jetified-ui-release\res
-com.societyapp-cardview-1.0.0-48 E:\.gradle\caches\8.11.1\transforms\98391d490abedfd0a97858df74d9f84e\transformed\cardview-1.0.0\res
-com.societyapp-navigation-common-2.7.6-49 E:\.gradle\caches\8.11.1\transforms\9933b12a8bb176ed51b9c4aaae54e9ca\transformed\navigation-common-2.7.6\res
-com.societyapp-jetified-hilt-navigation-compose-1.1.0-50 E:\.gradle\caches\8.11.1\transforms\9c2c52bc6e264dc64a862731e285e515\transformed\jetified-hilt-navigation-compose-1.1.0\res
-com.societyapp-jetified-core-ktx-1.13.1-51 E:\.gradle\caches\8.11.1\transforms\9d65ffda3844183d801171c803fe2f41\transformed\jetified-core-ktx-1.13.1\res
-com.societyapp-jetified-annotation-experimental-1.4.1-52 E:\.gradle\caches\8.11.1\transforms\a0061cc1143ed45b9d27bea3ba9748d8\transformed\jetified-annotation-experimental-1.4.1\res
-com.societyapp-jetified-activity-1.8.2-53 E:\.gradle\caches\8.11.1\transforms\aa8c0542f8d8430abb8414e1727ccf1a\transformed\jetified-activity-1.8.2\res
-com.societyapp-jetified-navigation-compose-2.7.6-54 E:\.gradle\caches\8.11.1\transforms\acdd3dbfcce8bb1f1cda64297cbd6481\transformed\jetified-navigation-compose-2.7.6\res
-com.societyapp-jetified-camera-core-1.3.1-55 E:\.gradle\caches\8.11.1\transforms\ad11cef7756da48035b776257786e930\transformed\jetified-camera-core-1.3.1\res
-com.societyapp-jetified-lifecycle-livedata-ktx-2.8.3-56 E:\.gradle\caches\8.11.1\transforms\aef70a29efe1fff5e32ae76112b92cc0\transformed\jetified-lifecycle-livedata-ktx-2.8.3\res
-com.societyapp-jetified-foundation-release-57 E:\.gradle\caches\8.11.1\transforms\b45ed558ba490084ce77a9d78e7ce209\transformed\jetified-foundation-release\res
-com.societyapp-jetified-lifecycle-runtime-release-58 E:\.gradle\caches\8.11.1\transforms\b68ece1d7435230e06f157bac28de42d\transformed\jetified-lifecycle-runtime-release\res
-com.societyapp-jetified-ui-tooling-data-release-59 E:\.gradle\caches\8.11.1\transforms\b9912b3bff449043a3f64ffdc189a26a\transformed\jetified-ui-tooling-data-release\res
-com.societyapp-jetified-ui-tooling-release-60 E:\.gradle\caches\8.11.1\transforms\bc972aa91c0052ab875722404078b52c\transformed\jetified-ui-tooling-release\res
-com.societyapp-browser-1.4.0-61 E:\.gradle\caches\8.11.1\transforms\c0e3a8cd42263acca1172320ce234f78\transformed\browser-1.4.0\res
-com.societyapp-databinding-adapters-8.10.1-62 E:\.gradle\caches\8.11.1\transforms\c28d8aa136db561929e17aa14d343703\transformed\databinding-adapters-8.10.1\res
-com.societyapp-transition-1.2.0-63 E:\.gradle\caches\8.11.1\transforms\c32ea56b99e26cbf69ab4c601c3a6396\transformed\transition-1.2.0\res
-com.societyapp-jetified-lifecycle-viewmodel-release-64 E:\.gradle\caches\8.11.1\transforms\c49f257940e092d50d1d887a4a5852ad\transformed\jetified-lifecycle-viewmodel-release\res
-com.societyapp-jetified-camera-lifecycle-1.3.1-65 E:\.gradle\caches\8.11.1\transforms\c591f977258347b4818bcdc8b28a250e\transformed\jetified-camera-lifecycle-1.3.1\res
-com.societyapp-jetified-lifecycle-viewmodel-compose-release-66 E:\.gradle\caches\8.11.1\transforms\c743571bb1d41677f5f07d83400cd459\transformed\jetified-lifecycle-viewmodel-compose-release\res
-com.societyapp-drawerlayout-1.1.1-67 E:\.gradle\caches\8.11.1\transforms\cbeb033e26dd29a0d6dd54515ef4ec9e\transformed\drawerlayout-1.1.1\res
-com.societyapp-navigation-runtime-2.7.6-68 E:\.gradle\caches\8.11.1\transforms\cc0b0d8515a4afedba841b8eb5cea036\transformed\navigation-runtime-2.7.6\res
-com.societyapp-navigation-runtime-ktx-2.7.6-69 E:\.gradle\caches\8.11.1\transforms\d28483a618f3cd0fa9c82349bcdc0c2e\transformed\navigation-runtime-ktx-2.7.6\res
-com.societyapp-jetified-play-services-base-18.1.0-70 E:\.gradle\caches\8.11.1\transforms\d38a2b8774fcacc509c177563e6a0e00\transformed\jetified-play-services-base-18.1.0\res
-com.societyapp-lifecycle-livedata-2.8.3-71 E:\.gradle\caches\8.11.1\transforms\d4ebcd7dc9ce00a533baeb5792c13305\transformed\lifecycle-livedata-2.8.3\res
-com.societyapp-jetified-savedstate-1.2.1-72 E:\.gradle\caches\8.11.1\transforms\d4ed425c9e65e77d397c3b39e4b2d57d\transformed\jetified-savedstate-1.2.1\res
-com.societyapp-jetified-graphics-path-1.0.1-73 E:\.gradle\caches\8.11.1\transforms\d82764e0846a8de3c4d4984897eaad4b\transformed\jetified-graphics-path-1.0.1\res
-com.societyapp-jetified-ui-geometry-release-74 E:\.gradle\caches\8.11.1\transforms\dc381952ca0195de6241ba6fa6efde8b\transformed\jetified-ui-geometry-release\res
-com.societyapp-jetified-ads-adservices-1.0.0-beta05-75 E:\.gradle\caches\8.11.1\transforms\df6ec32a79ee6e284290f67d2b582d2c\transformed\jetified-ads-adservices-1.0.0-beta05\res
-com.societyapp-jetified-lifecycle-process-2.8.3-76 E:\.gradle\caches\8.11.1\transforms\e0d33ced70d340ff592807a99d56d561\transformed\jetified-lifecycle-process-2.8.3\res
-com.societyapp-jetified-datetime-0.9.0-77 E:\.gradle\caches\8.11.1\transforms\e33e29bd82c23ce436dc210ab4950aa4\transformed\jetified-datetime-0.9.0\res
-com.societyapp-jetified-core-splashscreen-1.0.1-78 E:\.gradle\caches\8.11.1\transforms\e553e522d1bdc3644d3bf8d97ccab076\transformed\jetified-core-splashscreen-1.0.1\res
-com.societyapp-jetified-savedstate-ktx-1.2.1-79 E:\.gradle\caches\8.11.1\transforms\e5d38f0903b93f3c9bf2986c33c75318\transformed\jetified-savedstate-ktx-1.2.1\res
-com.societyapp-jetified-lifecycle-runtime-ktx-release-80 E:\.gradle\caches\8.11.1\transforms\e65cbf1688f2e1af36f6c07a5d56d747\transformed\jetified-lifecycle-runtime-ktx-release\res
-com.societyapp-jetified-checkout-1.6.35-81 E:\.gradle\caches\8.11.1\transforms\e6ddb9867e0eed89aac3fa7b9948e6ec\transformed\jetified-checkout-1.6.35\res
-com.societyapp-jetified-foundation-layout-release-82 E:\.gradle\caches\8.11.1\transforms\e83a7a5f161ff47e3179ab40dda3661b\transformed\jetified-foundation-layout-release\res
-com.societyapp-room-runtime-2.6.1-83 E:\.gradle\caches\8.11.1\transforms\e88195c46fb53ea373e7bccfe87616cb\transformed\room-runtime-2.6.1\res
-com.societyapp-jetified-material-icons-core-release-84 E:\.gradle\caches\8.11.1\transforms\eb1304715e1406a52e4fcb6fa0f3c441\transformed\jetified-material-icons-core-release\res
-com.societyapp-jetified-ui-tooling-preview-release-85 E:\.gradle\caches\8.11.1\transforms\f053eb07ba655a2ace886ee9b59ea6c1\transformed\jetified-ui-tooling-preview-release\res
-com.societyapp-jetified-material-icons-extended-release-86 E:\.gradle\caches\8.11.1\transforms\f05facd68cb5d315ae1b6ae73a4846f9\transformed\jetified-material-icons-extended-release\res
-com.societyapp-jetified-play-services-measurement-api-21.5.1-87 E:\.gradle\caches\8.11.1\transforms\f167f8a95561a3b593a04fb358dfa6bf\transformed\jetified-play-services-measurement-api-21.5.1\res
-com.societyapp-jetified-camera-view-1.3.1-88 E:\.gradle\caches\8.11.1\transforms\f1efaef837ea03127b2dd77a55b10faa\transformed\jetified-camera-view-1.3.1\res
-com.societyapp-core-runtime-2.2.0-89 E:\.gradle\caches\8.11.1\transforms\f3af88bc014fa69d3cf1e9f47ade5cf4\transformed\core-runtime-2.2.0\res
-com.societyapp-jetified-ui-text-release-90 E:\.gradle\caches\8.11.1\transforms\f918f97b9b2c39e49d3a8dfe7a8cc2fe\transformed\jetified-ui-text-release\res
-com.societyapp-fragment-1.5.1-91 E:\.gradle\caches\8.11.1\transforms\fc6ae9542116d4a855eee76e229ed713\transformed\fragment-1.5.1\res
-com.societyapp-jetified-play-services-maps-17.0.0-92 E:\.gradle\caches\8.11.1\transforms\ff250bac24a9989fbd9c42ba22da9ce3\transformed\jetified-play-services-maps-17.0.0\res
-com.societyapp-res-93 E:\society management app\app\build\generated\res\processDebugGoogleServices
-com.societyapp-resValues-94 E:\society management app\app\build\generated\res\resValues\debug
-com.societyapp-packageDebugResources-95 E:\society management app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.societyapp-packageDebugResources-96 E:\society management app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.societyapp-debug-97 E:\society management app\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.societyapp-debug-98 E:\society management app\app\src\debug\res
-com.societyapp-main-99 E:\society management app\app\src\main\res
+com.societyapp-jetified-camera-lifecycle-1.3.1-0 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\0002c0f7959793487c1c30fd5a956d14\transformed\jetified-camera-lifecycle-1.3.1\res
+com.societyapp-jetified-startup-runtime-1.1.1-1 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\00cb8a0bf5ceec5dea06d478a115c7fe\transformed\jetified-startup-runtime-1.1.1\res
+com.societyapp-jetified-graphics-path-1.0.1-2 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\0b444bd50b1d88f51abd8d66366f6b60\transformed\jetified-graphics-path-1.0.1\res
+com.societyapp-jetified-camera-video-1.3.1-3 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\0dee2c12d721a68b7145f4442c6bed40\transformed\jetified-camera-video-1.3.1\res
+com.societyapp-jetified-ads-adservices-java-1.0.0-beta05-4 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\0f6ff95ac3c8402a6e3b43b0f13c3df1\transformed\jetified-ads-adservices-java-1.0.0-beta05\res
+com.societyapp-jetified-play-services-auth-17.0.0-5 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\1077eeae15471159ede679c3865b3af7\transformed\jetified-play-services-auth-17.0.0\res
+com.societyapp-navigation-common-ktx-2.7.6-6 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\12b16a4c25397401c63c99961e7b5b8d\transformed\navigation-common-ktx-2.7.6\res
+com.societyapp-jetified-camera-camera2-1.3.1-7 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\16591b80915aead5d68fcb78a86f7e61\transformed\jetified-camera-camera2-1.3.1\res
+com.societyapp-jetified-lifecycle-viewmodel-ktx-2.10.0-8 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\1a5fbc5139f7370d8fcffbcb7285bf07\transformed\jetified-lifecycle-viewmodel-ktx-2.10.0\res
+com.societyapp-jetified-savedstate-9 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\1e9d47b9db3194f499102e8aa32a51b8\transformed\jetified-savedstate\res
+com.societyapp-jetified-core-ktx-1.15.0-10 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\1ea03889088496963a62fb923f963daa\transformed\jetified-core-ktx-1.15.0\res
+com.societyapp-lifecycle-livedata-2.10.0-11 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\210c72e2ece01704336123fb9963d5c6\transformed\lifecycle-livedata-2.10.0\res
+com.societyapp-jetified-lifecycle-runtime-12 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\210f2fde15df8cd8fb34e23c89f8fcdc\transformed\jetified-lifecycle-runtime\res
+com.societyapp-jetified-camera-core-1.3.1-13 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\26313f782b5a57a212be06f252606e89\transformed\jetified-camera-core-1.3.1\res
+com.societyapp-navigation-runtime-ktx-2.7.6-14 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\2647dff67b4ee1d9be37f8954f6c47dd\transformed\navigation-runtime-ktx-2.7.6\res
+com.societyapp-jetified-material3-1.1.2-15 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\271af9073b067e044f8bed9c7dab7911\transformed\jetified-material3-1.1.2\res
+com.societyapp-appcompat-1.6.1-16 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\2c06eec10cc8c4c1298b8cff6e977473\transformed\appcompat-1.6.1\res
+com.societyapp-jetified-datetime-0.9.0-17 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\2f93c5bbfb5e5d77c4ba6be13ea0dcaa\transformed\jetified-datetime-0.9.0\res
+com.societyapp-jetified-tracing-1.2.0-18 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\35785f97773df5b69417d455bef9329c\transformed\jetified-tracing-1.2.0\res
+com.societyapp-jetified-ui-release-19 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\382d9c25f5fa745beaf4d8789ac95ea6\transformed\jetified-ui-release\res
+com.societyapp-databinding-runtime-8.7.2-20 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\3b6c6f22312ebc0f44821243ae76ead2\transformed\databinding-runtime-8.7.2\res
+com.societyapp-transition-1.2.0-21 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\3d6a39d6a63dbc279458bdd310c14682\transformed\transition-1.2.0\res
+com.societyapp-jetified-annotation-experimental-1.4.1-22 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\409cbf2fb34d84fe2a6859423bbd9f3e\transformed\jetified-annotation-experimental-1.4.1\res
+com.societyapp-jetified-material-ripple-release-23 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\42d91daaf980a9e8170241e609c67562\transformed\jetified-material-ripple-release\res
+com.societyapp-constraintlayout-2.0.1-24 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\4512f90f30d1f27b78142be51d6eb975\transformed\constraintlayout-2.0.1\res
+com.societyapp-jetified-appcompat-resources-1.6.1-25 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\4967ac2ce9c8fbcd9200e0bd029e3e1c\transformed\jetified-appcompat-resources-1.6.1\res
+com.societyapp-jetified-emoji2-views-helper-1.4.0-26 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\49cdab1f759dd6452f8bf9544c9dabcf\transformed\jetified-emoji2-views-helper-1.4.0\res
+com.societyapp-jetified-activity-compose-1.8.2-27 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\4f4a8f62ee279d77ab08463e74fb4d4b\transformed\jetified-activity-compose-1.8.2\res
+com.societyapp-jetified-activity-ktx-1.8.2-28 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\5392ce5314fb92c6bdb30358cd55aa3b\transformed\jetified-activity-ktx-1.8.2\res
+com.societyapp-jetified-ui-graphics-release-29 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\5fdf0415bf81735e0b4f0af410fa2820\transformed\jetified-ui-graphics-release\res
+com.societyapp-jetified-core-viewtree-1.0.0-30 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\6207b2a55bf6a69c6965165d8ffe20b2\transformed\jetified-core-viewtree-1.0.0\res
+com.societyapp-jetified-ads-adservices-1.0.0-beta05-31 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\634dae6de4e9b71fbf6dacc2cd789bb5\transformed\jetified-ads-adservices-1.0.0-beta05\res
+com.societyapp-sqlite-2.4.0-32 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\6435548470c073dba0c01c15fc700b3b\transformed\sqlite-2.4.0\res
+com.societyapp-jetified-core-splashscreen-1.0.1-33 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\679fa6766a86c4f5250f8535cf55c734\transformed\jetified-core-splashscreen-1.0.1\res
+com.societyapp-material-1.9.0-34 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\6913df82a9a1871dcdee611cb4d47985\transformed\material-1.9.0\res
+com.societyapp-jetified-play-services-measurement-api-21.5.1-35 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\7547ea2b8c7676bd3f366312be03cbe7\transformed\jetified-play-services-measurement-api-21.5.1\res
+com.societyapp-jetified-firebase-messaging-23.4.1-36 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\76b3e0fae10c9fb6faa5024c55e1d577\transformed\jetified-firebase-messaging-23.4.1\res
+com.societyapp-jetified-profileinstaller-1.4.0-37 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\777cdd04c96e66bbb22ae5e3b7897e46\transformed\jetified-profileinstaller-1.4.0\res
+com.societyapp-jetified-play-services-maps-17.0.0-38 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\793882345881b84c845a010116848ba0\transformed\jetified-play-services-maps-17.0.0\res
+com.societyapp-drawerlayout-1.1.1-39 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\7a6233b6a4c643647b6e24ab8ce1b853\transformed\drawerlayout-1.1.1\res
+com.societyapp-jetified-play-services-basement-18.3.0-40 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\7bd36d19decca6d4cbfd7008f57655bc\transformed\jetified-play-services-basement-18.3.0\res
+com.societyapp-jetified-ui-test-manifest-1.9.0-41 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\7e675acc7dd34f8023d21ceb556dc135\transformed\jetified-ui-test-manifest-1.9.0\res
+com.societyapp-jetified-lifecycle-livedata-ktx-2.10.0-42 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\7edbcc41001750ab084cca4853a99684\transformed\jetified-lifecycle-livedata-ktx-2.10.0\res
+com.societyapp-coordinatorlayout-1.1.0-43 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\81061f4095157ad442903f11f4e10a9c\transformed\coordinatorlayout-1.1.0\res
+com.societyapp-jetified-savedstate-ktx-1.4.0-44 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\84a76a41cb96a4a9be15a8ef7a11bac1\transformed\jetified-savedstate-ktx-1.4.0\res
+com.societyapp-core-runtime-2.2.0-45 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\85a079c2e5fa38a7de0085a0bf275660\transformed\core-runtime-2.2.0\res
+com.societyapp-jetified-activity-1.8.2-46 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\85b1ef423a6c46db90ff96af34ad2a4c\transformed\jetified-activity-1.8.2\res
+com.societyapp-core-1.15.0-47 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\8a10246ac1b0613f7a9220959deb6c90\transformed\core-1.15.0\res
+com.societyapp-jetified-lifecycle-service-2.10.0-48 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\8fe934470208bddddf424948376e1963\transformed\jetified-lifecycle-service-2.10.0\res
+com.societyapp-jetified-play-services-wallet-18.1.3-49 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\90607ce0418956ccededa3198032ee5a\transformed\jetified-play-services-wallet-18.1.3\res
+com.societyapp-jetified-lifecycle-livedata-core-ktx-2.10.0-50 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\952e340928d5fbb542f8226d442b6103\transformed\jetified-lifecycle-livedata-core-ktx-2.10.0\res
+com.societyapp-lifecycle-livedata-core-2.10.0-51 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\a37cf30f59ddc94973dff5ecdad65010\transformed\lifecycle-livedata-core-2.10.0\res
+com.societyapp-jetified-room-ktx-2.6.1-52 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\a7b3828a1e3a0407bd86db8aebf5218b\transformed\jetified-room-ktx-2.6.1\res
+com.societyapp-jetified-foundation-release-53 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\aa4b80ab0bdb74e7693e56a7484a78b9\transformed\jetified-foundation-release\res
+com.societyapp-cardview-1.0.0-54 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\ae0e086e403c1e58f5d041effa1b09b9\transformed\cardview-1.0.0\res
+com.societyapp-jetified-material-release-55 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\b364f1ab95fbb2f07f6dc708856e0a36\transformed\jetified-material-release\res
+com.societyapp-jetified-checkout-1.6.35-56 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\b5c32d8e5c299f0073d784a7672ce571\transformed\jetified-checkout-1.6.35\res
+com.societyapp-jetified-material-icons-extended-release-57 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\b8e650f8e0d56a0e3ebd3d9b98d61cde\transformed\jetified-material-icons-extended-release\res
+com.societyapp-jetified-hilt-navigation-compose-1.1.0-58 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\b9ce494ef72608015b293b373f8e10f6\transformed\jetified-hilt-navigation-compose-1.1.0\res
+com.societyapp-browser-1.4.0-59 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\bbbca9bf5a2c4ba8fd878c243c16efaa\transformed\browser-1.4.0\res
+com.societyapp-navigation-runtime-2.7.6-60 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\bd37c2673b5c32456067d1c43256a28f\transformed\navigation-runtime-2.7.6\res
+com.societyapp-jetified-lifecycle-process-2.10.0-61 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\c124681177528d5c5752b26f470b97fc\transformed\jetified-lifecycle-process-2.10.0\res
+com.societyapp-jetified-emoji2-1.4.0-62 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\c4f61aeaf51182dbb2fd026ffff15a3c\transformed\jetified-emoji2-1.4.0\res
+com.societyapp-fragment-1.5.1-63 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\cc766847b25fb09474f815c55aa33392\transformed\fragment-1.5.1\res
+com.societyapp-jetified-firebase-common-20.4.2-64 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\cec7ed9fc4c6da6cfacd71eccdbb0f82\transformed\jetified-firebase-common-20.4.2\res
+com.societyapp-databinding-adapters-8.7.2-65 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\d6daa3b558196e75574a924c5e595ccb\transformed\databinding-adapters-8.7.2\res
+com.societyapp-jetified-hilt-navigation-1.1.0-66 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\de01d39a4ccc922bd6ac047d6f1816ba\transformed\jetified-hilt-navigation-1.1.0\res
+com.societyapp-jetified-lifecycle-viewmodel-67 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\deae21831e018263f0794b22caba2d41\transformed\jetified-lifecycle-viewmodel\res
+com.societyapp-jetified-coil-base-2.5.0-68 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\e284db7cba497b152a2d2dbffda36f66\transformed\jetified-coil-base-2.5.0\res
+com.societyapp-jetified-material-icons-core-release-69 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\ea0e6866306834d203c7f5355eea6ad9\transformed\jetified-material-icons-core-release\res
+com.societyapp-jetified-runtime-saveable-70 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\eabbc40dabc6857812e4fe66eb98192a\transformed\jetified-runtime-saveable\res
+com.societyapp-jetified-customview-poolingcontainer-1.0.0-71 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\ec31660df7961ac1b7adb88f778ffae7\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.societyapp-jetified-navigation-compose-2.7.6-72 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\ece23c35abc96a0b03eb1fba6ada5c9c\transformed\jetified-navigation-compose-2.7.6\res
+com.societyapp-recyclerview-1.1.0-73 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\f1a1042864cf46a8c825002353a71a26\transformed\recyclerview-1.1.0\res
+com.societyapp-jetified-viewpager2-1.0.0-74 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\f2ec94768da1a4dd4a9fa58e5d44410e\transformed\jetified-viewpager2-1.0.0\res
+com.societyapp-sqlite-framework-2.4.0-75 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\f40c3814d188c2a5bdba97e315effb5e\transformed\sqlite-framework-2.4.0\res
+com.societyapp-room-runtime-2.6.1-76 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\f44572a66d0904d4a8e0206eba6bbd20\transformed\room-runtime-2.6.1\res
+com.societyapp-jetified-play-services-base-18.1.0-77 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\f539f85b65afe936b8292ac8f2b97f15\transformed\jetified-play-services-base-18.1.0\res
+com.societyapp-navigation-common-2.7.6-78 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\f804f1b2e45e244e8f035c92dd9de1d7\transformed\navigation-common-2.7.6\res
+com.societyapp-jetified-camera-view-1.3.1-79 C:\Users\Shobhit Kumar\.gradle\caches\8.10.2\transforms\f8f0c48c2f9ab4c9ff8fb7e366dc227e\transformed\jetified-camera-view-1.3.1\res
+com.societyapp-res-80 D:\Society_Management_APP\app\build\generated\res\processDebugGoogleServices
+com.societyapp-resValues-81 D:\Society_Management_APP\app\build\generated\res\resValues\debug
+com.societyapp-packageDebugResources-82 D:\Society_Management_APP\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.societyapp-packageDebugResources-83 D:\Society_Management_APP\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.societyapp-debug-84 D:\Society_Management_APP\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.societyapp-debug-85 D:\Society_Management_APP\app\src\debug\res
+com.societyapp-main-86 D:\Society_Management_APP\app\src\main\res

@@ -21,7 +21,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class PaymentRepository_Factory implements Factory<PaymentRepository> {
   private final Provider<PaymentDao> paymentDaoProvider;

@@ -19,7 +19,9 @@ import javax.inject.Provider;
     "unchecked",
     "rawtypes",
     "KotlinInternal",
-    "KotlinInternalInJava"
+    "KotlinInternalInJava",
+    "cast",
+    "deprecation"
 })
 public final class UpdateTaskProgressUseCase_Factory implements Factory<UpdateTaskProgressUseCase> {
   private final Provider<WorkerRepository> workerRepositoryProvider;
